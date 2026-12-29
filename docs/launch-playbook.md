@@ -19,6 +19,19 @@ What has to happen before the first post goes out, who decides it, and in what o
 5. **Approval per post.** Henry says yes to a post id → `node pipeline/poster.mjs approve forq-001 --by henry` → `node pipeline/poster.mjs publish --confirm-henry` (dry run without a token: prints payloads, sends nothing).
 6. **Automation cadence.** The cycle (`node pipeline/run-cycle.mjs`) is not scheduled. An automation that runs it daily needs Henry's approval.
 
+## Ad shapes that win for food apps (Uppercut Concepts, 29 Dec)
+
+Uppercut's free Concepts library lists 8 real food & nutrition app UGC ads (409 across all niches). Read 29 Dec 2026; numbers from DarkUGC. Four rules came out of it (`basis: "uppercut"` in `data/learned.json`):
+
+| shape | the evidence | Forq's version |
+| --- | --- | --- |
+| **Hook + reaction** (6 of 8 ads) | Gustino "Ten years of cooking, now this" 1.36M views (7.1× brand median); Osta "Since when can it do this" 1.23M, 18 s, 3.2% engagement | a face reacts, then the pantry check → one shopping list |
+| **Shock first, magic action second** | both Osta ads and the Gustino ad open on the reaction, then show one capability | "the pantry already has 4 of them" → tap → list |
+| **Longest-running still wins** | Fig's ad of 20 Jun 2025 still has 81K views; Osta's Dec-2025 ad 1.18M | reuse a shape that keeps working; age alone is not a reason to drop it |
+| **Shortest still wins** | Olive's 9-second ad: 316K views, 5.0% like rate (highest in the set) | one object, one claim, no build-up |
+
+Vetting record: the concepts pages open without an account; the clip library is $49 (not bought, zero spend); Uppercut's Terms require 18+ for accounts (Henry turned 18 on 25 Dec, no account created); concepts are "references only … can't be licensed here", so we record the shape, numbers and link, never the footage or text. Full data: `research/uppercut-concepts.json`.
+
 ## The seven pre-post rules the first batch was built on
 
 From Henry's TikTok distribution rules (29 Dec), the Jonny UGC playbook and OPEN-217's rules (MF-1 … MF-7):
