@@ -1,0 +1,4 @@
+{
+  "note": "Henry's approvals live here. A post is approved only when this file has an entry with approved_by: henry (written by: node pipeline/poster.mjs approve <id> --by henry, only after Henry says yes). Empty = nothing approved, nothing posted.",
+  "approvals": []
+}

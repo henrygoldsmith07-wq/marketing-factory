@@ -1,0 +1,327 @@
+{
+  "post_id": "forq-004",
+  "generated_at": "2026-12-29T12:37:04.061Z",
+  "slides": [
+    {
+      "n": 1,
+      "type": "cover",
+      "file": "media/posts/forq-004/slide-01.jpg",
+      "headline": "7 dinners for about £27.30",
+      "sub": "",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "7 dinners for about £27.30",
+            "x": 72,
+            "y": 216,
+            "w": 890,
+            "h": 275,
+            "fontSize": 142,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "For anyone trying to eat well on a budget",
+            "x": 72,
+            "y": 1588,
+            "w": 858,
+            "h": 46,
+            "fontSize": 36,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "type": "before_after",
+      "file": "media/posts/forq-004/slide-02.jpg",
+      "headline": "6pm. No idea what's for dinner. → 7 dinners on the calendar.",
+      "sub": "",
+      "metrics": {
+        "bg": "#efe5d2",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "BEFORE",
+            "x": 72,
+            "y": 348,
+            "w": 936,
+            "h": 39,
+            "fontSize": 32,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "6pm. No idea what's for dinner.",
+            "x": 72,
+            "y": 421,
+            "w": 936,
+            "h": 192,
+            "fontSize": 96,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "kicker",
+            "text": "AFTER",
+            "x": 72,
+            "y": 1308,
+            "w": 936,
+            "h": 39,
+            "fontSize": 32,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "7 dinners on the calendar.",
+            "x": 72,
+            "y": 1381,
+            "w": 936,
+            "h": 192,
+            "fontSize": 96,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "type": "app",
+      "file": "media/posts/forq-004/slide-03.jpg",
+      "headline": "This week's food: about £27.30",
+      "sub": "7 meals planned · week is full",
+      "metrics": {
+        "bg": "#f1ebdd",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "This week's food: about £27.30",
+            "x": 72,
+            "y": 196,
+            "w": 912,
+            "h": 184,
+            "fontSize": 92,
+            "fg": "#17150f",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "7 meals planned · week is full",
+            "x": 72,
+            "y": 330,
+            "w": 898,
+            "h": 49,
+            "fontSize": 38,
+            "fg": "#5a5346",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 73,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#17150f",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "food-shopping-os.vercel.app",
+            "x": 246,
+            "y": 1724,
+            "w": 368,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "type": "text_card",
+      "file": "media/posts/forq-004/slide-04.jpg",
+      "headline": "£27.30 for seven planned dinners",
+      "sub": "From £1.10 a person.",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "£27.30",
+            "x": 72,
+            "y": 430,
+            "w": 936,
+            "h": 225,
+            "fontSize": 250,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "for seven planned dinners",
+            "x": 72,
+            "y": 880,
+            "w": 912,
+            "h": 88,
+            "fontSize": 86,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "From £1.10 a person.",
+            "x": 72,
+            "y": 1160,
+            "w": 888,
+            "h": 55,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 75,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "type": "end",
+      "file": "media/posts/forq-004/slide-05.jpg",
+      "headline": "Save this for your next shop.",
+      "sub": "Forq · free meal planner, no account",
+      "metrics": {
+        "bg": "#17150f",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "headline",
+            "text": "Save this for your next shop.",
+            "x": 72,
+            "y": 710,
+            "w": 898,
+            "h": 236,
+            "fontSize": 118,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Forq · free meal planner, no account",
+            "x": 72,
+            "y": 1120,
+            "w": 888,
+            "h": 52,
+            "fontSize": 40,
+            "fg": "#cfc8b8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1701,
+            "w": 80,
+            "h": 69,
+            "fontSize": 46,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "food-shopping-os.vercel.app",
+            "x": 246,
+            "y": 1726,
+            "w": 368,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#9a9384",
+            "bg": "#17150f",
+            "rightSafe": null
+          }
+        ]
+      }
+    }
+  ]
+}

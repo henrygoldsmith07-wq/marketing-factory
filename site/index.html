@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marketing factory — an agent-run TikTok and Instagram marketing system for our own apps.">
+  <title>Marketing factory — Forq</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" id="brand-btn" type="button" aria-label="Marketing factory — board">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/></svg>
+      </span>
+      <span>Marketing factory</span>
+    </button>
+    <nav class="tabs" id="tabs" aria-label="Views">
+      <button class="tab is-active" type="button" data-view="board">Board</button>
+      <button class="tab" type="button" data-view="overview">Overview</button>
+      <button class="tab" type="button" data-view="research">Research</button>
+      <button class="tab" type="button" data-view="studio">Studio</button>
+      <button class="tab" type="button" data-view="calendar">Calendar</button>
+    </nav>
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      <input id="search" type="search" placeholder="Search posts, hooks, accounts" aria-label="Search posts, hooks and accounts" autocomplete="off">
+    </label>
+    <div class="topstats" id="topstats" aria-live="polite"></div>
+    <button class="btn-primary" id="post-all" type="button">Post all</button>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme"></button>
+  </header>
+
+  <main>
+    <section class="view" id="view-board" aria-label="Board"></section>
+    <section class="view" id="view-overview" aria-label="Overview" hidden></section>
+    <section class="view" id="view-research" aria-label="Research" hidden></section>
+    <section class="view" id="view-studio" aria-label="Studio" hidden></section>
+    <section class="view" id="view-calendar" aria-label="Calendar" hidden></section>
+  </main>
+
+  <div class="popover" id="popover" hidden role="dialog" aria-label="Posting gate"></div>
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" hidden aria-label="Post details"></aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

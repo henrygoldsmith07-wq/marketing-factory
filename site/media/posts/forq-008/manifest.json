@@ -1,0 +1,202 @@
+{
+  "post_id": "forq-008",
+  "generated_at": "2026-12-29T12:37:10.773Z",
+  "slides": [
+    {
+      "n": 1,
+      "type": "cover",
+      "file": "media/posts/forq-008/slide-01.jpg",
+      "headline": "POV: dinner is 29% in your kitchen",
+      "sub": "",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "POV: dinner is 29% in your kitchen",
+            "x": 72,
+            "y": 216,
+            "w": 890,
+            "h": 217,
+            "fontSize": 112,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "For anyone who opens the fridge and sees nothing",
+            "x": 72,
+            "y": 1588,
+            "w": 858,
+            "h": 46,
+            "fontSize": 36,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "type": "text_card",
+      "file": "media/posts/forq-008/slide-02.jpg",
+      "headline": "29% already in your kitchen",
+      "sub": "Coconut chickpea curry · tonight",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "29%",
+            "x": 72,
+            "y": 430,
+            "w": 936,
+            "h": 324,
+            "fontSize": 360,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "already in your kitchen",
+            "x": 72,
+            "y": 880,
+            "w": 912,
+            "h": 88,
+            "fontSize": 86,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Coconut chickpea curry · tonight",
+            "x": 72,
+            "y": 1160,
+            "w": 888,
+            "h": 55,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 75,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "type": "text_card",
+      "file": "media/posts/forq-008/slide-03.jpg",
+      "headline": "50% for the tofu swap",
+      "sub": "Firm tofu in soy & ginger · 25 min",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "50%",
+            "x": 72,
+            "y": 430,
+            "w": 936,
+            "h": 324,
+            "fontSize": 360,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "for the tofu swap",
+            "x": 72,
+            "y": 880,
+            "w": 912,
+            "h": 88,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Firm tofu in soy & ginger · 25 min",
+            "x": 72,
+            "y": 1160,
+            "w": 888,
+            "h": 55,
+            "fontSize": 42,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 75,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          }
+        ]
+      }
+    }
+  ]
+}

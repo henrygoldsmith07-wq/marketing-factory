@@ -1,0 +1,11 @@
+{"at":"2026-12-29T12:36:43.408Z","role":"Scout","action":"read corpus","detail":"15 posts · 15 accounts · 14 profiles verified live · 4 formats · 3 hook patterns"}
+{"at":"2026-12-29T12:36:45.810Z","role":"Planner","action":"filled calendar","detail":"16 posts · {\"waiting\":7,\"making\":3,\"writing\":3,\"found\":3} · 7/20 slots filled (2026-12-29 + 6 days)"}
+{"at":"2026-12-29T12:36:47.597Z","role":"Hooks","action":"wrote hooks","detail":"13 posts touched · 10 picks"}
+{"at":"2026-12-29T12:37:37.910Z","role":"Slides","action":"rendered slides","detail":"forq-001 6/6 (cover, list_item, list_item, app, text_card, end) · forq-002 6/6 (cover, text_card, text_card, app, text_card, end) · forq-003 3/3 (reaction, text_card, end) · forq-004 5/5 (cover, before_after, app, text_card, end) · forq-005 1/1 (meme) · forq-006 5/5 (cover, before_after, app, text_card, end) · forq-007 4/6 (cover, list_item, list_item, app) · forq-008 3/5 (cover, text_card, text_card) · forq-009 2/4 (reaction, text_card) · forq-016 10/10 (listicle_cover, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app)"}
+{"at":"2026-12-29T12:37:38.761Z","role":"Checker","action":"checked","detail":"7 events · 1 failing"}
+{"at":"2026-12-29T12:38:00.863Z","role":"Slides","action":"rendered slides","detail":"forq-006 5/5 (cover, before_after, app, text_card, end)"}
+{"at":"2026-12-29T12:38:00.935Z","role":"Checker","action":"checked + fixed","detail":"10 events · 0 failing"}
+{"at":"2026-12-29T12:38:01.105Z","role":"Captions","action":"wrote captions","detail":"7 captions"}
+{"at":"2026-12-29T12:38:02.854Z","role":"Checker","action":"checked","detail":"7 events · 0 failing"}
+{"at":"2026-12-29T12:38:03.004Z","role":"Poster","action":"queue validated","detail":"7 waiting for Henry's yes · 0 posted"}
+{"at":"2026-12-29T12:38:03.418Z","role":"Learner","action":"research rules only","detail":"22 research rules · 0 measured rules · 0 posts with metrics"}

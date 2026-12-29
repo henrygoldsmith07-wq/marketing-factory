@@ -1,0 +1,185 @@
+{
+  "updated_at": "2026-12-29T09:45:00Z",
+  "lines": [
+    {
+      "id": "forq",
+      "name": "Forq",
+      "repo": "henrygoldsmith07-wq/food-shopping-os",
+      "url": "https://food-shopping-os.vercel.app",
+      "demo_url": "https://food-shopping-os.vercel.app/demo",
+      "headline": "Good food. Less guesswork.",
+      "tagline": "Tell Forq what you are eating; it works out what to buy; it helps you waste less.",
+      "category": "Food & cooking",
+      "status": "live",
+      "active": true,
+      "checked_at": "2026-12-29",
+      "factory": {
+        "goal": "3 posts a day, every day",
+        "posts_per_day": 3,
+        "slot_times": ["09:00", "12:30", "18:00"],
+        "timezone": "Europe/London",
+        "started_at": "2026-12-29",
+        "tint": "apricot",
+        "channels": [
+          { "platform": "tiktok", "handle": null, "status": "not_connected", "via": "Buffer (planned, needs Henry's approval)" },
+          { "platform": "instagram", "handle": null, "status": "not_connected", "via": "Buffer (planned, needs Henry's approval)" }
+        ],
+        "audience": "People who cook at home, plan loosely and throw food away: students, couples and budget-conscious households in the UK.",
+        "what_it_does": [
+          "Plan the week's meals, or start from a seeded demo week.",
+          "Subtracts what is already in your pantry before writing the shopping list.",
+          "One shopping list with estimated basket, per-item prices and a midweek top-up split.",
+          "Cook, log leftovers, and feed what happened back into next week's plan.",
+          "Free, no account needed, local-first on your device."
+        ],
+        "facts": [
+          { "key": "week_check", "text": "23 items on the list; your pantry may already cover one.", "source": "Forq demo week screen, 29 Dec 2026" },
+          { "key": "pantry_check", "text": "Check pantry before buying · 4 items.", "source": "Forq demo Shop screen, 29 Dec 2026" },
+          { "key": "list_count", "text": "23 items to shop; estimated basket about £32.64 for 22 items (1 item with no price yet).", "source": "Forq demo Shop screen, 29 Dec 2026" },
+          { "key": "plan_cost", "text": "7 meals planned · about £27.30.", "source": "Forq demo Plan screen, 29 Dec 2026" },
+          { "key": "dinners_full", "text": "Dinners planned 7 of 7 · open nights 0 · week is full.", "source": "Forq demo Plan screen, 29 Dec 2026" },
+          { "key": "topup", "text": "Could wait for a top-up · 6 (first needed Friday dinner: chicken thighs, garlic, lemons).", "source": "Forq demo Shop screen, 29 Dec 2026" },
+          { "key": "curry_pct", "text": "Coconut Chickpea Curry: 29% already in your kitchen · 25 min · £1.10 a serving.", "source": "Forq demo Week screen, 29 Dec 2026" },
+          { "key": "tofu_pct", "text": "Alternative: Firm tofu in soy & ginger with white rice · 50% in your kitchen · 25 min.", "source": "Forq demo Week screen, 29 Dec 2026" },
+          { "key": "traybake", "text": "Lemon Chicken Traybake · £1.85 a person.", "source": "Forq demo Plan screen, 29 Dec 2026" },
+          { "key": "cook_together", "text": "Cook these together: Coconut Chickpea Curry + Smoky Three-Bean Chilli — both use chopped tomatoes, onion; prep once, save about 5 min.", "source": "Forq demo Plan screen, 29 Dec 2026" },
+          { "key": "library", "text": "Recipe library: 2,009 recipes; 824 in Dinner; Air Fryer Chicken Fajitas: 480 kcal · 36g protein · £2.10 a serving.", "source": "Forq demo Recipes screen, 29 Dec 2026" },
+          { "key": "cook", "text": "Coconut Chickpea Curry · 25 min · 430 kcal · £1.10 a serving.", "source": "Forq demo Cook screen, 29 Dec 2026" },
+          { "key": "landing", "text": "Good food. Less guesswork. Tell Forq what you are eating; it works out what to buy; it helps you waste less.", "source": "food-shopping-os.vercel.app, 29 Dec 2026" }
+        ]
+      }
+    },
+    {
+      "id": "arise",
+      "name": "Arise",
+      "repo": "henrygoldsmith07-wq/arise",
+      "url": "https://arise-jet-six.vercel.app",
+      "tagline": "A training log with scheduled programs and honest progression math — your data stays on your device.",
+      "category": "Fitness",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "draftwise",
+      "name": "Draftwise",
+      "repo": "henrygoldsmith07-wq/draftwise",
+      "url": "https://draftwise-black.vercel.app",
+      "tagline": "A private, local-first writing workspace with optional BYOK AI suggestions.",
+      "category": "Writing",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "sixthstep",
+      "name": "SixthStep",
+      "repo": "henrygoldsmith07-wq/sixthstep",
+      "url": "https://sixthstep.vercel.app",
+      "tagline": "Find work experience, make sense of opportunities, and build your future. Made for UK sixth form students.",
+      "category": "Education",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "revise",
+      "name": "Revise",
+      "repo": "henrygoldsmith07-wq/revise",
+      "url": "https://revise-gray.vercel.app",
+      "tagline": "WJEC A-level revision that tells you the one thing to do next.",
+      "category": "Study",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "road-ready",
+      "name": "Road Ready",
+      "repo": "henrygoldsmith07-wq/road-ready",
+      "url": "https://road-ready-kappa.vercel.app",
+      "tagline": "Pass your driving test: practice questions, mock exams, road sign flashcards, progress tracking.",
+      "category": "Driving",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "daily-debate",
+      "name": "Daily Debate",
+      "repo": "henrygoldsmith07-wq/daily-debate",
+      "url": "https://daily-debate-brown.vercel.app",
+      "tagline": "Argue a motion against an AI opponent, get one weakness to fix, rewrite that move — about 4 minutes a day.",
+      "category": "Speaking",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "solstice-calendar",
+      "name": "Solstice Calendar",
+      "repo": "henrygoldsmith07-wq/solstice-calendar",
+      "url": "https://solstice-calendar.vercel.app",
+      "tagline": "A fast, local-first calendar. No account, no server, no tracking.",
+      "category": "Productivity",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "reflect",
+      "name": "Reflect",
+      "repo": "henrygoldsmith07-wq/emotion-tracker",
+      "url": "https://emotion-tracker-ten.vercel.app",
+      "tagline": "Go deeper than a mood log — work through what actually happened before you act on it.",
+      "category": "Wellbeing",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "rapport",
+      "name": "Rapport",
+      "repo": "henrygoldsmith07-wq/rapport",
+      "url": "https://rapport-mu.vercel.app",
+      "tagline": "A personal training system for practical communication skills.",
+      "category": "Social skills",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "le-studio",
+      "name": "Le Studio",
+      "repo": "henrygoldsmith07-wq/french-practice",
+      "url": "https://french-practice-ivory.vercel.app",
+      "tagline": "The French speaking coach that finds the mistakes you keep making.",
+      "category": "Language",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "eatup-pro",
+      "name": "EatUp",
+      "repo": "henrygoldsmith07-wq/eatup-pro",
+      "url": "https://eatup-pro-5kds.vercel.app",
+      "tagline": "See what's eating your PC — disk space analyzer and cleanup tool for Windows.",
+      "category": "PC utility",
+      "status": "live",
+      "active": false,
+      "factory": null
+    },
+    {
+      "id": "life-essential-skills",
+      "name": "Life Essential Skills",
+      "repo": "henrygoldsmith07-wq/life-essential-skills",
+      "url": "https://life-essential-skills.vercel.app",
+      "tagline": "A competency-based practical-life curriculum: money, work, health, wellbeing, relationships, independence.",
+      "category": "Life skills",
+      "status": "live",
+      "active": false,
+      "factory": null
+    }
+  ]
+}

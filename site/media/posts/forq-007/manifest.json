@@ -1,0 +1,230 @@
+{
+  "post_id": "forq-007",
+  "generated_at": "2026-12-29T12:37:09.677Z",
+  "slides": [
+    {
+      "n": 1,
+      "type": "cover",
+      "file": "media/posts/forq-007/slide-01.jpg",
+      "headline": "POV: 6pm and dinner is planned",
+      "sub": "",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "POV: 6pm and dinner is planned",
+            "x": 72,
+            "y": 216,
+            "w": 890,
+            "h": 244,
+            "fontSize": 126,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "For anyone stuck at 6pm with no idea",
+            "x": 72,
+            "y": 1588,
+            "w": 858,
+            "h": 46,
+            "fontSize": 36,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "type": "list_item",
+      "file": "media/posts/forq-007/slide-02.jpg",
+      "headline": "Coconut chickpea curry",
+      "sub": "25 min · £1.10 a serving",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "1 of 7",
+            "x": 918,
+            "y": 150,
+            "w": 90,
+            "h": 39,
+            "fontSize": 32,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Coconut chickpea curry",
+            "x": 72,
+            "y": 1323,
+            "w": 858,
+            "h": 234,
+            "fontSize": 118,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          },
+          {
+            "role": "sub",
+            "text": "25 min · £1.10 a serving",
+            "x": 72,
+            "y": 1581,
+            "w": 858,
+            "h": 48,
+            "fontSize": 38,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "type": "list_item",
+      "file": "media/posts/forq-007/slide-03.jpg",
+      "headline": "Smoky three-bean chilli",
+      "sub": "cook once, eat it twice",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "2 of 7",
+            "x": 912,
+            "y": 150,
+            "w": 96,
+            "h": 39,
+            "fontSize": 32,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Smoky three-bean chilli",
+            "x": 72,
+            "y": 1323,
+            "w": 858,
+            "h": 234,
+            "fontSize": 118,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          },
+          {
+            "role": "sub",
+            "text": "cook once, eat it twice",
+            "x": 72,
+            "y": 1581,
+            "w": 858,
+            "h": 48,
+            "fontSize": 38,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "file": "media/posts/forq-007/slide-04.jpg",
+      "headline": "Seven dinners on the calendar",
+      "sub": "Dinners planned 7 of 7 · week is full",
+      "metrics": {
+        "bg": "#f1ebdd",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Seven dinners on the calendar",
+            "x": 72,
+            "y": 196,
+            "w": 912,
+            "h": 184,
+            "fontSize": 92,
+            "fg": "#17150f",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Dinners planned 7 of 7 · week is full",
+            "x": 72,
+            "y": 330,
+            "w": 898,
+            "h": 49,
+            "fontSize": 38,
+            "fg": "#5a5346",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 73,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#17150f",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "food-shopping-os.vercel.app",
+            "x": 246,
+            "y": 1724,
+            "w": 368,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          }
+        ]
+      }
+    }
+  ]
+}

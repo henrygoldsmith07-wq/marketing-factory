@@ -1,0 +1,252 @@
+{
+  "generated_at": "2026-12-29T12:38:03.414Z",
+  "app": "forq",
+  "posts_posted_with_metrics": 0,
+  "note": "No post has been published yet: every post stops at Waiting for you until Henry approves it. The rules below are the research rules the first batch was built on. Measured rules appear here as soon as real numbers arrive in data/metrics.json.",
+  "rules": [
+    {
+      "id": "rule-plain-title",
+      "text": "Plain title on slide 1",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-hooks-food"
+      ],
+      "evidence": "11 of 15 hooks are plain titles; median save rate 3.5%.",
+      "status": "active"
+    },
+    {
+      "id": "rule-number-in-hook",
+      "text": "Put a number in the hook",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-food",
+        "slidemill-hooks-food"
+      ],
+      "evidence": "Numbered-list hooks: median save rate 4% (@nourishwithrosa 5.3%, @jalalsamfit 2.7%); 3 of 14 TikTok posts put a number in slide 1.",
+      "status": "active"
+    },
+    {
+      "id": "rule-pov",
+      "text": "POV puts the viewer in the slide",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-hooks-food"
+      ],
+      "evidence": "2 POV hooks: @dominiquevjohn 15.5M views / 5.2% saved, @dafinafitness 15.8M views / 4.2% saved.",
+      "status": "active"
+    },
+    {
+      "id": "rule-one-item-per-slide",
+      "text": "One item per slide",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-food"
+      ],
+      "evidence": "One item per slide: median save rate 4.5% (n=6); story in photos 2.7% (n=6); niche median 4%.",
+      "status": "active"
+    },
+    {
+      "id": "rule-short-text",
+      "text": "8 words or less on the cover",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-food"
+      ],
+      "evidence": "Slidemill: the photos do the work, the text stays short — about 12 words a slide; the 15 hooks above run from 2 to 17 words. We hold the cover to 8.",
+      "status": "active"
+    },
+    {
+      "id": "rule-small-accounts",
+      "text": "Small accounts can win",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-food",
+        "tiktok-profiles-live"
+      ],
+      "evidence": "8 of 14 accounts with recorded followers are under 100K. @_heyitsphiaaa: 1,482 followers live, 1.6M views, 240x her usual likes. @kaitlindelro: 8,688 followers, 2.6M views, 60x.",
+      "status": "active"
+    },
+    {
+      "id": "rule-end-on-save",
+      "text": "End on a reason to save",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-food"
+      ],
+      "evidence": "@nourishwithrosa \"save for inspo\" (7.4M views, 5.3% saved), @breadmealsdaily \"save this for your next shopping trip\" (8.2M, 2.6%), @fueledrecipes \"save this for later\" (5.6M, 2.5%). 1 posts put save language on the last slide.",
+      "status": "active"
+    },
+    {
+      "id": "rule-app-once",
+      "text": "Show the app on one slide, not every slide",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-food"
+      ],
+      "evidence": "Slidemill's reuse guide: give your product one natural place in the post, not every slide. @emmaa.photos puts the app card on the last slide only (12.8M views, 2.8% saved).",
+      "status": "active"
+    },
+    {
+      "id": "rule-who-its-for",
+      "text": "Say who it's for in the first line",
+      "basis": "henry-rule",
+      "source_ids": [
+        "tiktok-distribution-rules"
+      ],
+      "evidence": "Henry's TikTok distribution rules: who it's for in the first line; one thing to argue about; copy the skeleton, not the text.",
+      "status": "active"
+    },
+    {
+      "id": "rule-argue",
+      "text": "One thing to argue about in every post",
+      "basis": "henry-rule",
+      "source_ids": [
+        "tiktok-distribution-rules"
+      ],
+      "evidence": "Henry's TikTok distribution rules. Every post carries one claim someone could disagree with; the caption states it plainly.",
+      "status": "active"
+    },
+    {
+      "id": "rule-no-on-video-sources",
+      "text": "No sources on the slides — sources go in the caption",
+      "basis": "henry-rule",
+      "source_ids": [
+        "henry-video-review-28dec"
+      ],
+      "evidence": "Henry, 28 Dec 2026: put sources in the caption or bio, not on the video. Slides carry no source or credit lines; captions do.",
+      "status": "active"
+    },
+    {
+      "id": "rule-3-hashtags",
+      "text": "3 hashtags, not 30",
+      "basis": "research",
+      "source_ids": [
+        "slidemill-food"
+      ],
+      "evidence": "Slidemill's food & nutrition posts do not rely on hashtag stacks; short niche tags only. We cap every caption at 3.",
+      "status": "active"
+    },
+    {
+      "id": "rule-hook-stack",
+      "text": "Stack three hooks: visual, text, verbal",
+      "basis": "jonny-ugc",
+      "source_ids": [
+        "jonny-ugc-playbook"
+      ],
+      "evidence": "Jonny UGC (@jonnyscales): stack visual, text and verbal hooks in the first two seconds; open a loop only the product demo closes. Every post stores all three.",
+      "status": "active"
+    },
+    {
+      "id": "rule-product-is-entertainment",
+      "text": "Make the product the entertainment",
+      "basis": "jonny-ugc",
+      "source_ids": [
+        "jonny-ugc-playbook"
+      ],
+      "evidence": "Jonny UGC: dramatic before/after, discovering something, an unexpected number — don't explain the app, show the moment. Our before/after and number posts lead.",
+      "status": "active"
+    },
+    {
+      "id": "rule-ig-first",
+      "text": "Instagram first for app installs",
+      "basis": "jonny-ugc",
+      "source_ids": [
+        "jonny-ugc-playbook",
+        "open217-rules"
+      ],
+      "evidence": "Jonny UGC, 24 Dec: 'if I launched a canvas UGC campaign today, I'd start on instagram, not tiktok … ig views turn into installs more consistently.' Forq's first channel is Instagram; TikTok follows once its handle is confirmed.",
+      "status": "active"
+    },
+    {
+      "id": "rule-kill-rule",
+      "text": "Kill rule: a format under 0.5× the account median after 3 posts is cut",
+      "basis": "jonny-ugc",
+      "source_ids": [
+        "jonny-ugc-playbook",
+        "open217-rules"
+      ],
+      "evidence": "Jonny UGC: the top 10% of creators drive ~90% of views; set a numeric kill rule before launch. The rule engine in pipeline/learn.mjs applies it once metrics exist.",
+      "status": "active"
+    },
+    {
+      "id": "rule-replicate-10x",
+      "text": "A 10× outlier gets a same-skeleton follow-up within 24 hours",
+      "basis": "jonny-ugc",
+      "source_ids": [
+        "jonny-ugc-playbook",
+        "open217-rules"
+      ],
+      "evidence": "Jonny UGC: copy outliers, not the biggest — a creator's last 20 videos, median, 10× above is a format worth stealing; replicate any winner within 24 hours. Copy the skeleton, never the text.",
+      "status": "active"
+    },
+    {
+      "id": "rule-caption-shape",
+      "text": "Caption: who it's for first, one arguable question last, 3 hashtags",
+      "basis": "henry-rule",
+      "source_ids": [
+        "tiktok-distribution-rules",
+        "open217-rules"
+      ],
+      "evidence": "Henry's TikTok distribution rules + OPEN-217 SW-1/SW-4/SW-5: 0 of 6 posted TikTok captions named the viewer or ended with a comment prompt; 0 comments and 0 shares on all 6.",
+      "status": "active"
+    },
+    {
+      "id": "rule-live-url",
+      "text": "Count a post as posted only with a live URL",
+      "basis": "open217",
+      "source_ids": [
+        "open217-rules"
+      ],
+      "evidence": "OPEN-217 MF-7 / FM-4: 44 Buffer-sent posts vs 4 posted rows in the pipeline DB; every posted post here needs a live_url and the same six numbers.",
+      "status": "active"
+    },
+    {
+      "id": "rule-weekly-review",
+      "text": "Weekly 3-best / 3-worst review, Sunday 18:00 GMT",
+      "basis": "open217",
+      "source_ids": [
+        "open217-rules"
+      ],
+      "evidence": "OPEN-217 AN-2: review the 3 best and 3 worst per platform every Sunday and name what changes next week; would have killed the worst format after 10 posts, not 52.",
+      "status": "active"
+    },
+    {
+      "id": "rule-warmup",
+      "text": "1-week warm-up with non-branded posts before the app posts",
+      "basis": "jonny-ugc",
+      "source_ids": [
+        "jonny-ugc-playbook",
+        "open217-rules"
+      ],
+      "evidence": "Jonny UGC: 3–5 dedicated creator accounts, 3 posts a day each, rotating 5–10 proven formats, 1-week non-branded warm-up, replicate winners within 24 hours. Needs Henry's approval before any account is created.",
+      "status": "planned"
+    },
+    {
+      "id": "rule-outlier-db",
+      "text": "50-video outlier database before posting",
+      "basis": "jonny-ugc",
+      "source_ids": [
+        "jonny-ugc-playbook",
+        "open217-rules"
+      ],
+      "evidence": "Jonny UGC: 50 viral videos in the niche — 500K+ views, under 10K followers, last 30 days, formats that repeat — then pick the 5 most repeatable. This corpus is 15 curated posts, not 50 recent ones.",
+      "status": "gap"
+    }
+  ],
+  "measured": {
+    "posts": [],
+    "measured_rules": [],
+    "account_median_views": null,
+    "niche_median_save_rate": 4,
+    "keep_list": [],
+    "kill_list": [],
+    "replicate": [],
+    "weekly_review": {
+      "cadence": "Sunday 18:00 GMT",
+      "best": [],
+      "worst": []
+    }
+  },
+  "metrics_source": null,
+  "metrics_updated_at": null
+}

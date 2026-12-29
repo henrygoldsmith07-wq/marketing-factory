@@ -1,0 +1,191 @@
+{
+  "post_id": "forq-003",
+  "generated_at": "2026-12-29T12:37:02.773Z",
+  "slides": [
+    {
+      "n": 1,
+      "type": "reaction",
+      "file": "media/posts/forq-003/slide-01.jpg",
+      "headline": "4 items you were about to buy twice",
+      "sub": "",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "4 items you were about to buy twice",
+            "x": 72,
+            "y": 1342,
+            "w": 868,
+            "h": 158,
+            "fontSize": 80,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 140
+          },
+          {
+            "role": "sub",
+            "text": "the list gets shorter",
+            "x": 72,
+            "y": 1569,
+            "w": 858,
+            "h": 51,
+            "fontSize": 40,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "type": "text_card",
+      "file": "media/posts/forq-003/slide-02.jpg",
+      "headline": "4 items to check before you buy",
+      "sub": "Your pantry may already cover them.",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "4",
+            "x": 72,
+            "y": 430,
+            "w": 936,
+            "h": 378,
+            "fontSize": 420,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "items to check before you buy",
+            "x": 72,
+            "y": 880,
+            "w": 912,
+            "h": 175,
+            "fontSize": 86,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Your pantry may already cover them.",
+            "x": 72,
+            "y": 1160,
+            "w": 888,
+            "h": 55,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 75,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "type": "end",
+      "file": "media/posts/forq-003/slide-03.jpg",
+      "headline": "Save this for your next shop.",
+      "sub": "Forq · free meal planner, no account",
+      "metrics": {
+        "bg": "#17150f",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "headline",
+            "text": "Save this for your next shop.",
+            "x": 72,
+            "y": 710,
+            "w": 898,
+            "h": 236,
+            "fontSize": 118,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Forq · free meal planner, no account",
+            "x": 72,
+            "y": 1120,
+            "w": 888,
+            "h": 52,
+            "fontSize": 40,
+            "fg": "#cfc8b8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1701,
+            "w": 80,
+            "h": 69,
+            "fontSize": 46,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "food-shopping-os.vercel.app",
+            "x": 246,
+            "y": 1726,
+            "w": 368,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#9a9384",
+            "bg": "#17150f",
+            "rightSafe": null
+          }
+        ]
+      }
+    }
+  ]
+}
