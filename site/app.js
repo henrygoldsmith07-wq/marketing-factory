@@ -134,6 +134,28 @@
           ${ruleHtml}
           <div style="padding-top:8px"><button class="link" type="button" data-goto="research" style="background:none;border:none;padding:0;font-size:12px">All ${(learned?.rules || []).length} rules →</button></div>
         </div>
+        ${(() => {
+          const uc = research.uppercut_concepts;
+          if (!uc || !uc.concepts?.length) return "";
+          const counts = {};
+          uc.concepts.forEach((c) => {
+            counts[c.shape] = (counts[c.shape] || 0) + 1;
+          });
+          const rows = Object.entries(counts)
+            .sort((a, b) => b[1] - a[1])
+            .map(
+              ([shape, n]) =>
+                `<div class="rule-row"><span class="dot"></span><span>${esc(shape)}<span class="rule-basis">${n} of ${uc.concepts.length} ads</span></span></div>`
+            )
+            .join("");
+          const top = [...uc.concepts].sort((a, b) => b.views - a.views)[0];
+          return `<div class="panel">
+          <h3>Ad shapes that work</h3>
+          ${rows}
+          <div class="rule-row"><span class="dot"></span><span>Top: ${esc(top.brand)} — “${esc(top.hook)}”<span class="rule-basis">${fmtCompact(top.views)} views</span></span></div>
+          <div style="padding-top:8px"><button class="link" type="button" data-goto="research" style="background:none;border:none;padding:0;font-size:12px">Uppercut concepts →</button></div>
+        </div>`;
+        })()}
         <div class="panel">
           <h3>Agent roles</h3>
           ${roles.map(([ic, name, stat]) => `<div class="role">${icon(ic)}<span class="role-name">${esc(name)}</span><span class="role-stat">${esc(stat)}</span></div>`).join("")}
@@ -301,6 +323,41 @@
   }
 
   /* ---------------- research ---------------- */
+  function uppercutPanel(r) {
+    const uc = r.uppercut_concepts;
+    if (!uc || !uc.concepts?.length) return "";
+    const counts = {};
+    uc.concepts.forEach((c) => {
+      counts[c.shape] = (counts[c.shape] || 0) + 1;
+    });
+    const max = Math.max(1, ...Object.values(counts));
+    const bars = Object.entries(counts)
+      .sort((a, b) => b[1] - a[1])
+      .map(
+        ([shape, n]) => `<div class="bar-row">
+          <span class="bar-name">${esc(shape)}</span>
+          <span class="bar-track"><span class="bar-fill" style="width:${Math.round((n / max) * 100)}%"></span></span>
+          <span class="bar-val">${n} of ${uc.concepts.length} ads</span>
+        </div>`
+      )
+      .join("");
+    const rows = uc.concepts
+      .map(
+        (c) => `<div class="pattern-row">
+          <div class="pattern-head"><b>${esc(c.brand)} — ${esc(c.hook)}</b><span class="muted num">${fmtCompact(c.views)} views · ${esc(c.shape)}</span></div>
+          <div class="pattern-ex">${esc(c.description)} <span class="muted">${esc(c.posted)}${c.duration_s ? ` · ${c.duration_s} s` : ""}${c.outlier_multiple ? ` · ${c.outlier_multiple}× brand median` : ""}${c.engagement_rate != null ? ` · ${c.engagement_rate}% engagement` : ""} · <a class="link" href="${esc(c.original)}" target="_blank" rel="noopener">open post ↗</a></span></div>
+        </div>`
+      )
+      .join("");
+    const s = uc.source;
+    return `<div class="panel" style="padding:14px;margin-top:14px">
+        <div class="section-head" style="margin-top:0"><span class="section-title">UGC ad shapes · Uppercut concepts</span><span class="section-sub">${uc.concepts.length} food & nutrition ads · ${uc.summary.total_in_library} in the library · read 29 Dec 2026</span></div>
+        <div class="bars">${bars}</div>
+        <div class="rule-list">${rows}</div>
+        <div class="pattern-ex muted" style="margin-top:8px">${esc(s.what_it_is)} <b>Vetting:</b> ${esc(s.vetting.verdict)} — ${esc(s.vetting.free)} <b>Age:</b> ${esc(s.vetting.age)} <b>Licence:</b> ${esc(s.vetting.licence)} <a class="link" href="${esc(s.url)}" target="_blank" rel="noopener">open concepts ↗</a></div>
+      </div>`;
+  }
+
   function renderResearch() {
     const r = research;
     const st = r.stats;
@@ -389,6 +446,8 @@
       </div>`
         )
         .join("")}
+
+      ${uppercutPanel(r)}
 
       <div class="panel" style="padding:14px;margin-top:14px">
         <div class="section-head" style="margin-top:0"><span class="section-title">Accounts</span><span class="section-sub">${accounts.length} of ${r.accounts.length} · click a row for the post</span></div>

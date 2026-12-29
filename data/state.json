@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:38:04.023Z",
+  "generated_at": "2026-12-29T17:28:15.473Z",
   "posts": 16,
   "by_status": {
     "waiting": 7,
@@ -11,6 +11,6 @@
   "posted": 0,
   "slides_built": 45,
   "checks_passed": 7,
-  "rules": 22,
+  "rules": 26,
   "measured_rules": 0
 }

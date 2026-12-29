@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:36:43.403Z",
+  "generated_at": "2026-12-29T17:27:27.422Z",
   "niche": "food and nutrition",
   "app": "forq",
   "sources": [
@@ -59,6 +59,14 @@
       "title": "Learned rules for the fleet — from everything posted, 23–29 Dec 2026 (MF-1 to MF-7, SW-1/SW-4/SW-5, AN-2)",
       "captured_at": "2026-12-29",
       "kind": "fleet analysis of 44 Buffer-sent posts plus the Jonny UGC playbook, routed by the Captain to OPEN-214"
+    },
+    {
+      "id": "uppercut-concepts",
+      "publisher": "Uppercut (Godspeed Labs) — Concepts library, from Henry 29 Dec",
+      "title": "Real UGC ads from other apps that are working now — Food & nutrition (8 concepts, 409 total)",
+      "url": "https://app.uppercuthq.com/concepts?niche=food",
+      "captured_at": "2026-12-29",
+      "kind": "free-to-view concepts; per-post numbers, dates and run times read on DarkUGC; paid clip library ($49) not bought; shapes are references only, never licensed footage"
     }
   ],
   "stats": {
@@ -1872,6 +1880,42 @@
       ],
       "evidence": "Jonny UGC: 50 viral videos in the niche — 500K+ views, under 10K followers, last 30 days, formats that repeat — then pick the 5 most repeatable. This corpus is 15 curated posts, not 50 recent ones.",
       "status": "gap"
+    },
+    {
+      "id": "rule-ad-hook-reaction",
+      "text": "Hook + reaction is the winning shape in food apps: a face reacts, then one app action",
+      "basis": "uppercut",
+      "source_ids": [
+        "uppercut-concepts"
+      ],
+      "evidence": "6 of 8 food & nutrition UGC ads in Uppercut's Concepts library are Hook + reaction across 6 brands; 2 are Text over B-roll. Gustino \"Ten years of cooking, now this\" 1.4M, Osta \"Years of cooking, just found this\" 1.2M, Osta \"Since when can it do this\" 1.2M."
+    },
+    {
+      "id": "rule-ad-shock-demo",
+      "text": "Open on the shock, then show the one magic action",
+      "basis": "uppercut",
+      "source_ids": [
+        "uppercut-concepts"
+      ],
+      "evidence": "Gustino \"Ten years of cooking, now this\" 1.4M views (7.1× brand median); Osta \"Since when can it do this\" 1.23M views, 3.2% engagement, 18 s. Forq's version: the pantry already has 4 of them → one shopping list."
+    },
+    {
+      "id": "rule-ad-long-run",
+      "text": "Longest-running ads still win: the oldest food ad in the set is still pulling 81K views after 18 months",
+      "basis": "uppercut",
+      "source_ids": [
+        "uppercut-concepts"
+      ],
+      "evidence": "Fig \"Salad kit isn't vegetarian\" posted 2025-06-20 (18.3 months ago), still 81.3K views; Osta 2025-12-30 (12.0 months ago) still 1.2M. Age alone does not retire an ad shape."
+    },
+    {
+      "id": "rule-ad-short",
+      "text": "Shortest ad still wins: 9 seconds, 316K views, 5% like rate",
+      "basis": "uppercut",
+      "source_ids": [
+        "uppercut-concepts"
+      ],
+      "evidence": "Olive \"Found a cleaner protein shake\" runs 9 s: 315.6K views and 5% like rate — the highest in the set (5 ads with a recorded rate)."
     }
   ],
   "photos": [
@@ -2067,9 +2111,206 @@
       "post_id": "forq-016"
     }
   ],
+  "uppercut_concepts": {
+    "source": {
+      "id": "uppercut-concepts",
+      "name": "Uppercut — Concepts library",
+      "url": "https://app.uppercuthq.com/concepts?niche=food",
+      "hub_url": "https://app.uppercuthq.com/concepts",
+      "post_url": "https://x.com/Nihalgoyal3/status/2137838652353089584",
+      "author": "@Nihalgoyal3 on X, relayed by Henry 29 Dec 2026",
+      "operator": "Godspeed Labs Private Limited (India), uppercuthq.com",
+      "checked_at": "2026-12-29",
+      "what_it_is": "A free-to-view catalogue of 409 real UGC ads from other apps that are running now, with view counts, ad shape (Hook + reaction / Text over B-roll), platform and a link to the original post. 8 of them are in Food & nutrition (recipe, meal-planning, protein and fasting apps).",
+      "vetting": {
+        "verdict": "Adopt (concepts as research only) / Skip (the $49 clip library)",
+        "free": "The Concepts pages open without an account: all 8 food concepts read on 29 Dec 2026. Previews are free. Clips cost $49 once — not bought, zero spend.",
+        "age": "Uppercut Terms (last updated 28 Dec 2026) section 2: 'You must be at least 18 and use Uppercut for business or professional purposes.' Henry turned 18 on 25 Dec 2026, so the gate is met; no account was created anyway.",
+        "card": "No card needed to view concepts. Buying Full access would need one — skipped.",
+        "licence": "Concepts are other brands' public ads: 'references only. Each belongs to its brand and creator, isn't part of the Uppercut library and can't be licensed here.' We record the shape, the numbers and the link; we do not download, re-cut or post the footage.",
+        "terms_do_not": "Don't scrape, share accounts or keys, or present personas as real people. Read by hand, 8 pages, no scraping.",
+        "original_post": "Every concept links to the brand's post; numbers per post were read on DarkUGC (darkugc.com/video/<id>), which records the view count, likes, run time and post date.",
+        "verdict_reason": "The free concepts page gives a real, dated list of food-app UGC ads with their winning shapes. The paid clip library is not needed: we make our own slides from real Forq screens and free-licence photos."
+      }
+    },
+    "summary": {
+      "total_in_library": 409,
+      "food_concepts": 8,
+      "brands": 6,
+      "by_shape": {
+        "Hook + reaction": 6,
+        "Text over B-roll": 2
+      },
+      "by_platform": {
+        "tiktok": 7,
+        "instagram": 1
+      },
+      "views_total": 4653393,
+      "views_median": 257784,
+      "longest_running_months": 18.3,
+      "oldest_post": "Fig — 20 Jun 2025",
+      "shortest_ad_seconds": 9,
+      "note": "Views are DarkUGC's recorded numbers on 29 Dec 2026; durations were only shown for some posts. Shapes as Uppercut labels them."
+    },
+    "concepts": [
+      {
+        "id": "tt-7666066503363546400",
+        "brand": "Gustino",
+        "hook": "Ten years of cooking, now this",
+        "shape": "Hook + reaction",
+        "platform": "tiktok",
+        "views": 1357734,
+        "likes": 9123,
+        "posted": "2026-07-24",
+        "duration_s": null,
+        "engagement_rate": 0.7,
+        "creator": "@cookingwithkaya43",
+        "description": "A creator shows shock before demonstrating how the Gustino app extracts recipes directly from TikTok food videos.",
+        "original": "https://www.tiktok.com/@cookingwithkaya43/video/7666066503363546400",
+        "source": "https://darkugc.com/video/tt-7666066503363546400",
+        "brand_median_views": 192300,
+        "outlier_multiple": 7.1,
+        "why_it_works": "Discovery claim + a face that already trusts it: 'ten years of cooking, now this'."
+      },
+      {
+        "id": "tt-7589788047437253909",
+        "brand": "Osta",
+        "hook": "Years of cooking, just found this",
+        "shape": "Hook + reaction",
+        "platform": "tiktok",
+        "views": 1184575,
+        "likes": 19782,
+        "posted": "2025-12-30",
+        "duration_s": 22,
+        "engagement_rate": null,
+        "creator": "@cookedbysammy",
+        "description": "A creator in her car reacts to finding an app that turns recipe videos into a saved ingredient list and instructions.",
+        "original": "https://www.tiktok.com/@cookedbysammy/video/7589788047437253909",
+        "source": "https://darkugc.com/video/tt-7589788047437253909",
+        "brand_median_views": null,
+        "outlier_multiple": null,
+        "why_it_works": "The shock is about wasted time, not the app: 'years of cooking, just found this'."
+      },
+      {
+        "id": "tt-7623179422673194256",
+        "brand": "Osta",
+        "hook": "Since when can it do this",
+        "shape": "Hook + reaction",
+        "platform": "tiktok",
+        "views": 1227419,
+        "likes": 20708,
+        "posted": "2026-03-30",
+        "duration_s": 18,
+        "engagement_rate": 3.2,
+        "creator": "@cookedby.sarah",
+        "description": "A creator shows genuine shock discovering how Osta instantly turns TikTok recipe videos into saved ingredient lists and instructions.",
+        "original": "https://www.tiktok.com/@cookedby.sarah/video/7623179422673194256",
+        "source": "https://darkugc.com/video/tt-7623179422673194256",
+        "brand_median_views": 439063,
+        "outlier_multiple": 2.8,
+        "why_it_works": "One capability, shown in 18 seconds, with an 'I didn't know that existed' reaction."
+      },
+      {
+        "id": "tt-7518904948889750797",
+        "brand": "Olive",
+        "hook": "Found a cleaner protein shake",
+        "shape": "Hook + reaction",
+        "platform": "tiktok",
+        "views": 315638,
+        "likes": 15857,
+        "posted": "2025-06-22",
+        "duration_s": 9,
+        "engagement_rate": 5,
+        "creator": "@jumokewellness",
+        "description": "A creator holds up a protein shake inside a short 9-second clip; caption 'And it has more protein!!!'.",
+        "original": "https://www.tiktok.com/@jumokewellness/video/7518904948889750797",
+        "source": "https://darkugc.com/video/tt-7518904948889750797",
+        "brand_median_views": null,
+        "outlier_multiple": null,
+        "why_it_works": "The shortest ad in the set (9 s) and the highest like rate (5%): one object, one claim, no build-up."
+      },
+      {
+        "id": "ig-DeKZNi9pmKU",
+        "brand": "RecipeVault",
+        "hook": "Fake Instagram update reveal",
+        "shape": "Hook + reaction",
+        "platform": "instagram",
+        "views": 199930,
+        "likes": 232,
+        "posted": "2026-10-06",
+        "duration_s": null,
+        "engagement_rate": 0.1,
+        "creator": "@recipes.with.kelsey",
+        "description": "A creator reacts to a new Instagram sharing feature that automatically imports recipes into RecipeVault.",
+        "original": "https://www.instagram.com/reel/DeKZNi9pmKU",
+        "source": "https://darkugc.com/video/ig-DeKZNi9pmKU",
+        "brand_median_views": 199930,
+        "outlier_multiple": 1,
+        "why_it_works": "Borrows a familiar UI pattern ('a new update') to announce a feature; the weakest engagement in the set (0.1%)."
+      },
+      {
+        "id": "tt-7518055020122623287",
+        "brand": "Fig",
+        "hook": "Salad kit isn't vegetarian",
+        "shape": "Hook + reaction",
+        "platform": "tiktok",
+        "views": 81329,
+        "likes": 466,
+        "posted": "2025-06-20",
+        "duration_s": null,
+        "engagement_rate": 0.7,
+        "creator": "@nom.nom.em",
+        "description": "A creator reacts with disbelief in front of the Fig app showing that a Caesar salad kit is not vegetarian.",
+        "original": "https://www.tiktok.com/@nom.nom.em/video/7518055020122623287",
+        "source": "https://darkugc.com/video/tt-7518055020122623287",
+        "brand_median_views": 88369,
+        "outlier_multiple": 0.9,
+        "why_it_works": "Surprising fact about something in your trolley ('check before you buy'), not about the app."
+      },
+      {
+        "id": "tt-7635270430818880798",
+        "brand": "Fig",
+        "hook": "Jealous of almond-mom kids",
+        "shape": "Text over B-roll",
+        "platform": "tiktok",
+        "views": 171135,
+        "likes": 2112,
+        "posted": "2026-05-02",
+        "duration_s": null,
+        "engagement_rate": null,
+        "creator": "@millieeatshealthy",
+        "description": "A creator eats a healthy meal with a text-over-b-roll confession about 'almond-mom' families; caption 'groceries aren't light work anymore'.",
+        "original": "https://www.tiktok.com/@millieeatshealthy/video/7635270430818880798",
+        "source": "https://darkugc.com/video/tt-7635270430818880798",
+        "brand_median_views": null,
+        "outlier_multiple": null,
+        "why_it_works": "A relatable in-group confession carries the ad; the app is barely visible."
+      },
+      {
+        "id": "tt-7620752832383290645",
+        "brand": "Glow",
+        "hook": "Honest diet progress update",
+        "shape": "Text over B-roll",
+        "platform": "tiktok",
+        "views": 115633,
+        "likes": 1293,
+        "posted": "2026-03-24",
+        "duration_s": 26,
+        "engagement_rate": null,
+        "creator": "@seohyunnim_96",
+        "description": "A creator shares an honest diet progress update over footage of a protein shake; caption 'Sorry guys'.",
+        "original": "https://www.tiktok.com/@seohyunnim_96/video/7620752832383290645",
+        "source": "https://darkugc.com/video/tt-7620752832383290645",
+        "brand_median_views": null,
+        "outlier_multiple": null,
+        "why_it_works": "Honest diary framing without a hard sell; lowest reach in the set."
+      }
+    ]
+  },
   "gaps": [
     "Corpus size: 15 real slideshow posts from Slidemill's curated food & nutrition list (numbers recorded 17 Dec 2026), not the 50-video, last-30-days database in Jonny UGC's playbook. A live 30-day feed needs a TikTok data source; Slidemill's month pages are the free next step.",
     "Comment mining ('what app is this?' under viral posts) is not wired: TikTok comments need a logged-out page render that did not return comments in testing.",
-    "No post metrics exist yet: nothing is posted until Henry approves the waiting batch. Measured rules stay empty until then."
+    "No post metrics exist yet: nothing is posted until Henry approves the waiting batch. Measured rules stay empty until then.",
+    "Uppercut's Concepts library gives 8 food & nutrition ads (409 across all niches) and no ad duration for 4 of them; the paid clip library ($49) was not bought. Ad shapes are read from the page titles, not from watching the videos."
   ]
 }

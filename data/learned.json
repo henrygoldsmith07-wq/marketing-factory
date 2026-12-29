@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:38:03.414Z",
+  "generated_at": "2026-12-29T17:27:53.544Z",
   "app": "forq",
   "posts_posted_with_metrics": 0,
   "note": "No post has been published yet: every post stops at Waiting for you until Henry approves it. The rules below are the research rules the first batch was built on. Measured rules appear here as soon as real numbers arrive in data/metrics.json.",
@@ -231,6 +231,46 @@
       ],
       "evidence": "Jonny UGC: 50 viral videos in the niche — 500K+ views, under 10K followers, last 30 days, formats that repeat — then pick the 5 most repeatable. This corpus is 15 curated posts, not 50 recent ones.",
       "status": "gap"
+    },
+    {
+      "id": "rule-ad-hook-reaction",
+      "text": "Hook + reaction is the winning shape in food apps: a face reacts, then one app action",
+      "basis": "uppercut",
+      "source_ids": [
+        "uppercut-concepts"
+      ],
+      "evidence": "6 of 8 food & nutrition UGC ads in Uppercut's Concepts library are Hook + reaction across 6 brands; 2 are Text over B-roll. Gustino \"Ten years of cooking, now this\" 1.4M, Osta \"Years of cooking, just found this\" 1.2M, Osta \"Since when can it do this\" 1.2M.",
+      "status": "active"
+    },
+    {
+      "id": "rule-ad-shock-demo",
+      "text": "Open on the shock, then show the one magic action",
+      "basis": "uppercut",
+      "source_ids": [
+        "uppercut-concepts"
+      ],
+      "evidence": "Gustino \"Ten years of cooking, now this\" 1.4M views (7.1× brand median); Osta \"Since when can it do this\" 1.23M views, 3.2% engagement, 18 s. Forq's version: the pantry already has 4 of them → one shopping list.",
+      "status": "active"
+    },
+    {
+      "id": "rule-ad-long-run",
+      "text": "Longest-running ads still win: the oldest food ad in the set is still pulling 81K views after 18 months",
+      "basis": "uppercut",
+      "source_ids": [
+        "uppercut-concepts"
+      ],
+      "evidence": "Fig \"Salad kit isn't vegetarian\" posted 2025-06-20 (18.3 months ago), still 81.3K views; Osta 2025-12-30 (12.0 months ago) still 1.2M. Age alone does not retire an ad shape.",
+      "status": "active"
+    },
+    {
+      "id": "rule-ad-short",
+      "text": "Shortest ad still wins: 9 seconds, 316K views, 5% like rate",
+      "basis": "uppercut",
+      "source_ids": [
+        "uppercut-concepts"
+      ],
+      "evidence": "Olive \"Found a cleaner protein shake\" runs 9 s: 315.6K views and 5% like rate — the highest in the set (5 ads with a recorded rate).",
+      "status": "active"
     }
   ],
   "measured": {

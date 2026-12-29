@@ -72,6 +72,7 @@ Written by Scout from `research/corpus.food.json` and `research/photos.json`.
 - `outlier_watch[]` — accounts under 10K followers with 500K+ views
 - `rules[]` — the research rules, each `{ id, text, basis, status, evidence }`
 - `fleet_formats[]` — formats borrowed from our own fleet (the GloryOfMind listicle skeleton)
+- `uppercut_concepts` — Uppercut's Concepts library (8 food & nutrition UGC ads of 409), with per-ad views, likes, run time, post date, shape (Hook + reaction / Text over B-roll), original link, and the vetting record (free, 18+ terms, references only). See `research/uppercut-concepts.json`
 - `gaps[]` — what the research does **not** have yet (corpus size, comment mining, no metrics)
 - `sources[]` — every source with publisher, title, url, capture date
 

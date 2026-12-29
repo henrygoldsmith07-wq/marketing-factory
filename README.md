@@ -93,6 +93,7 @@ Screenshots: [board](docs/screenshots/01-board.png) · [overview](docs/screensho
 - **Hook patterns:** POV 4.7% saved (2 posts) · Numbered list 4.0% (2) · Plain title 3.5% (11).
 - **Outlier watch** (<10K followers, 500K+ views): @_heyitsphiaaa 1.6M views / 1,480 followers / 240× · @kaitlindelro 2.6M / 8,646 / 60×.
 - **20 free-licence photos** (12 Unsplash, 8 Openverse CC0/CC-BY) with photographer + licence metadata; credits go in captions, never on slides.
+- **Uppercut Concepts (real UGC ads from food apps, vetted free + 18+, 29 Dec):** 8 food & nutrition ads of 409 in the library — 6 of 8 are "hook + reaction" and 2 are "text over B-roll"; the oldest still pulls 81K views after 18 months (Fig, 20 Jun 2025) and the shortest runs 9 s at 316K views / 5% like rate (Olive). View counts, dates and run times read from DarkUGC; paid clip library ($49) not bought; shapes are references only, never licensed footage. `research/uppercut-concepts.json`.
 - **Gaps stated on the dashboard:** 15-post corpus vs Jonny UGC's 50-video 30-day database; comment mining not wired; no post metrics yet.
 
 ## Repository map

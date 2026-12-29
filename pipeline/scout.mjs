@@ -11,6 +11,7 @@ import path from "node:path";
 
 const corpus = readJson("research/corpus.food.json");
 const photos = readJson("research/photos.json", { photos: [] });
+const uppercut = readJson("research/uppercut-concepts.json", null);
 if (!corpus) throw new Error("research/corpus.food.json missing");
 
 const posts = corpus.posts;
@@ -262,7 +263,61 @@ const rules = [
     evidence: "Jonny UGC: 50 viral videos in the niche — 500K+ views, under 10K followers, last 30 days, formats that repeat — then pick the 5 most repeatable. This corpus is 15 curated posts, not 50 recent ones.",
     status: "gap",
   },
+  ...uppercutRules(uppercut),
 ];
+
+/** Uppercut Concepts (app.uppercuthq.com/concepts?niche=food): 8 real food-app UGC ads, read 29 Dec 2026. */
+function uppercutRules(u) {
+  if (!u || !Array.isArray(u.concepts) || !u.concepts.length) return [];
+  const c = u.concepts;
+  const HR = c.filter((x) => x.shape === "Hook + reaction");
+  const TB = c.filter((x) => x.shape === "Text over B-roll");
+  const brands = new Set(c.map((x) => x.brand));
+  const byViews = [...c].sort((a, b) => b.views - a.views);
+  const byDate = [...c].sort((a, b) => a.posted.localeCompare(b.posted));
+  const oldest = byDate[0];
+  const months = (iso) => ((Date.parse("2026-12-29") - Date.parse(iso)) / (1000 * 60 * 60 * 24 * 30.44)).toFixed(1);
+  const withDur = c.filter((x) => x.duration_s);
+  const shortest = [...withDur].sort((a, b) => a.duration_s - b.duration_s)[0];
+  const topLike = [...c].filter((x) => x.engagement_rate != null).sort((a, b) => b.engagement_rate - a.engagement_rate)[0];
+  const top = byViews[0];
+  return [
+    {
+      id: "rule-ad-hook-reaction",
+      text: "Hook + reaction is the winning shape in food apps: a face reacts, then one app action",
+      basis: "uppercut",
+      source_ids: ["uppercut-concepts"],
+      evidence: `${HR.length} of ${c.length} food & nutrition UGC ads in Uppercut's Concepts library are Hook + reaction across ${brands.size} brands; ${TB.length} are Text over B-roll. ` +
+        HR.slice(0, 3)
+          .map((x) => `${x.brand} "${x.hook}" ${fmt(x.views)}`)
+          .join(", ") +
+        ".",
+    },
+    {
+      id: "rule-ad-shock-demo",
+      text: "Open on the shock, then show the one magic action",
+      basis: "uppercut",
+      source_ids: ["uppercut-concepts"],
+      evidence: `${top.brand} "${top.hook}" ${fmt(top.views)} views (${top.outlier_multiple}× brand median); Osta "Since when can it do this" 1.23M views, 3.2% engagement, 18 s. ` +
+        `Forq's version: the pantry already has 4 of them → one shopping list.`,
+    },
+    {
+      id: "rule-ad-long-run",
+      text: "Longest-running ads still win: the oldest food ad in the set is still pulling 81K views after 18 months",
+      basis: "uppercut",
+      source_ids: ["uppercut-concepts"],
+      evidence: `${oldest.brand} "${oldest.hook}" posted ${oldest.posted} (${months(oldest.posted)} months ago), still ${fmt(oldest.views)} views; Osta ${byDate[2].posted} (${months(byDate[2].posted)} months ago) still ${fmt(byDate[2].views)}. Age alone does not retire an ad shape.`,
+    },
+    {
+      id: "rule-ad-short",
+      text: "Shortest ad still wins: 9 seconds, 316K views, 5% like rate",
+      basis: "uppercut",
+      source_ids: ["uppercut-concepts"],
+      evidence: `${shortest.brand} "${shortest.hook}" runs ${shortest.duration_s} s: ${fmt(shortest.views)} views and ${shortest.engagement_rate}% like rate — the highest in the set (${c.filter((x) => x.engagement_rate != null).length} ads with a recorded rate).` +
+        (topLike && topLike !== shortest ? ` Next: ${topLike.brand} ${topLike.engagement_rate}%.` : ""),
+    },
+  ];
+}
 
 const research = {
   generated_at: new Date().toISOString(),
@@ -299,6 +354,14 @@ const research = {
       captured_at: "2026-12-29",
       kind: "fleet analysis of 44 Buffer-sent posts plus the Jonny UGC playbook, routed by the Captain to OPEN-214",
     },
+    {
+      id: "uppercut-concepts",
+      publisher: "Uppercut (Godspeed Labs) — Concepts library, from Henry 29 Dec",
+      title: "Real UGC ads from other apps that are working now — Food & nutrition (8 concepts, 409 total)",
+      url: "https://app.uppercuthq.com/concepts?niche=food",
+      captured_at: "2026-12-29",
+      kind: "free-to-view concepts; per-post numbers, dates and run times read on DarkUGC; paid clip library ($49) not bought; shapes are references only, never licensed footage",
+    },
   ],
   stats: {
     ...corpus.corpus_stats,
@@ -326,10 +389,18 @@ const research = {
       post_id: "forq-016",
     },
   ],
+  uppercut_concepts: uppercut
+    ? {
+        source: uppercut.source,
+        summary: uppercut.summary,
+        concepts: uppercut.concepts,
+      }
+    : null,
   gaps: [
     "Corpus size: 15 real slideshow posts from Slidemill's curated food & nutrition list (numbers recorded 17 Dec 2026), not the 50-video, last-30-days database in Jonny UGC's playbook. A live 30-day feed needs a TikTok data source; Slidemill's month pages are the free next step.",
     "Comment mining ('what app is this?' under viral posts) is not wired: TikTok comments need a logged-out page render that did not return comments in testing.",
     "No post metrics exist yet: nothing is posted until Henry approves the waiting batch. Measured rules stay empty until then.",
+    "Uppercut's Concepts library gives 8 food & nutrition ads (409 across all niches) and no ad duration for 4 of them; the paid clip library ($49) was not bought. Ad shapes are read from the page titles, not from watching the videos.",
   ],
 };
 

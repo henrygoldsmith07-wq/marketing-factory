@@ -9,3 +9,5 @@
 {"at":"2026-12-29T12:38:02.854Z","role":"Checker","action":"checked","detail":"7 events · 0 failing"}
 {"at":"2026-12-29T12:38:03.004Z","role":"Poster","action":"queue validated","detail":"7 waiting for Henry's yes · 0 posted"}
 {"at":"2026-12-29T12:38:03.418Z","role":"Learner","action":"research rules only","detail":"22 research rules · 0 measured rules · 0 posts with metrics"}
+{"at":"2026-12-29T17:27:27.675Z","role":"Scout","action":"read corpus","detail":"15 posts · 15 accounts · 14 profiles verified live · 4 formats · 3 hook patterns"}
+{"at":"2026-12-29T17:27:53.552Z","role":"Learner","action":"research rules only","detail":"26 research rules · 0 measured rules · 0 posts with metrics"}
