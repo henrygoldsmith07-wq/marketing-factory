@@ -13,6 +13,7 @@
     "captions": "node pipeline/captions.mjs",
     "poster": "node pipeline/poster.mjs",
     "learn": "node pipeline/learn.mjs",
+    "ingest": "node pipeline/metrics-ingest.mjs",
     "site": "node pipeline/build-site.mjs",
     "cycle": "node pipeline/run-cycle.mjs",
     "serve": "node scripts/serve.mjs",

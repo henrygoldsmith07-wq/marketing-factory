@@ -64,6 +64,15 @@ Measured rules are written to `data/learned.json` alongside the research rules, 
 
 The schema's `missing_data` block records the same gaps, so the dashboard can state them rather than hide them.
 
+## How to ingest a reading
+
+```bash
+node pipeline/metrics-ingest.mjs --sample            # print a valid sample row
+node pipeline/metrics-ingest.mjs numbers.json        # validate, merge, mark posted, run Learner + site
+```
+
+`numbers.json` can be one row, an array of rows, or `{ "posts": { "<id>": row } }`. A row is refused without a `live_url`, a numeric `views`, a known `platform`/`source`, or when its `fetched_at` is older than the reading on file. Accepted rows set `post.live_url`, `post.metrics` and `post.status = "posted"` (the live URL is the proof), then the script re-runs the Learner and rebuilds the dashboard. Rows refused are printed and left out.
+
 ## Cadence once live
 
 1. Post at the slot time from `data/queue.json` (Buffer or native app), then record `live_url` + `posted_at` and set `post.metrics` from the first reading.
