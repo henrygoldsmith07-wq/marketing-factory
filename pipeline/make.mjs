@@ -25,7 +25,7 @@ if (!todo.length) {
   process.exit(0);
 }
 
-const browser = await chromium.launch({ channel: "chrome", headless: true });
+const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, headless: true } : { channel: "chrome", headless: true });
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 const tmpDir = path.join(os.tmpdir(), "mf-slides");
 fs.mkdirSync(tmpDir, { recursive: true });
