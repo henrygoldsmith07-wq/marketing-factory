@@ -8,8 +8,8 @@ First app: **Forq** (`henrygoldsmith07-wq/food-shopping-os`, https://food-shoppi
 
 ## What the first cycle produced (Forq, 29 Dec 2026)
 
-- **16 briefs → 7 posts waiting for Henry's yes**, 3 still making (partial slides), 3 writing (partial hooks), 3 found.
-- **45 slides rendered** at 1080×1920 JPEG; all 7 waiting posts pass the Checker's **12 pre-post checks**.
+- **17 briefs → 8 posts waiting for Henry's yes**, 3 still making (partial slides), 3 writing (partial hooks), 3 found.
+- **48 slides rendered** at 1080×1920 JPEG; all 8 waiting posts pass the Checker's **12 pre-post checks**.
 - **0 posted, 0 approved, 0 measured rules, £0 spent.** `data/approvals.json` and `data/metrics.json` are empty by design.
 - **One real send-back:** `forq-006` failed `no_typos` ("pantrey" → pantry), the Checker auto-fixed it, Slides re-rendered it, the Checker re-checked and passed it. The history is on the post.
 
@@ -22,6 +22,7 @@ First app: **Forq** (`henrygoldsmith07-wq/food-shopping-os`, https://food-shoppi
 | forq-005 | Wed 30 Dec · 18:00 | meme | 3 jars of cumin, 0 needed | 1 |
 | forq-006 | Thu 31 Dec · 09:00 | before / after | 4 items to check before you buy | 5 |
 | forq-016 | Thu 31 Dec · 12:30 | listicle | POV: your phone gets useful in 2027 | 10 |
+| forq-017 | Thu 31 Dec · 18:00 | reaction | 23 items, 4 you already own | 3 |
 
 `forq-016` is a fleet listicle — "9 apps to download before 2027" — built from the GloryOfMind skeleton (copy the shape, not the text) with nine of our own live apps, real icons and real phone screens. See [docs/launch-playbook.md](docs/launch-playbook.md) for the app list and why Slimout and EatUp are not in it.
 
@@ -55,6 +56,7 @@ node pipeline/run-cycle.mjs --now 2026-12-29T09:50:00Z   # one full cycle, ~4 mi
 npm run serve                    # dashboard at http://127.0.0.1:4173
 npm test                         # unit tests + data invariants
 npm run screens                  # re-capture docs/screenshots
+npm run audit                    # the one scripted check for recurring miss classes (12 checks)
 ```
 
 Individual steps: `npm run scout`, `planner`, `hooks`, `make`, `check`, `captions`, `poster`, `learn`, `site`.
@@ -95,6 +97,10 @@ Screenshots: [board](docs/screenshots/01-board.png) · [overview](docs/screensho
 - **20 free-licence photos** (12 Unsplash, 8 Openverse CC0/CC-BY) with photographer + licence metadata; credits go in captions, never on slides.
 - **Uppercut Concepts (real UGC ads from food apps, vetted free + 18+, 29 Dec):** 8 food & nutrition ads of 409 in the library — 6 of 8 are "hook + reaction" and 2 are "text over B-roll"; the oldest still pulls 81K views after 18 months (Fig, 20 Jun 2025) and the shortest runs 9 s at 316K views / 5% like rate (Olive). View counts, dates and run times read from DarkUGC; paid clip library ($49) not bought; shapes are references only, never licensed footage. `research/uppercut-concepts.json`.
 - **Gaps stated on the dashboard:** 15-post corpus vs Jonny UGC's 50-video 30-day database; comment mining not wired; no post metrics yet.
+
+## Recurring miss-class checklist (software-factory rule)
+
+Before any PR: run `npm run audit` and paste the pass line. It covers the recurring miss classes — view mounted in the DOM, dark palette, AA contrast in both themes, every waiting post on all 12 checks, slide files on disk, a post is posted only with a live URL, state drift, `site/data.js` rebuilt, no sources on slides, caption shape, rule base. `npm test` covers the logic. Add a new line to `scripts/audit.mjs` every time a new miss ships.
 
 ## Repository map
 
