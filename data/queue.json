@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:38:02.995Z",
+  "generated_at": "2026-12-31T06:14:49.815Z",
   "app": "forq",
   "gate": "waiting_for_henry",
   "note": "Every post below stops at Waiting for you. Nothing posts without Henry's explicit yes for that post id.",
@@ -227,6 +227,33 @@
       ],
       "slides": 10,
       "format": "listicle",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    },
+    {
+      "post_id": "forq-017",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-31T18:00:00.000Z",
+      "due_at_london": "Thu 31 Dec · 18:00",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone who writes the shopping list from memory.\nTen years of cooking still ends in the same list every week. Forq turns this week's dinners into one list, with 4 items already at home subtracted before you shop. Free, no account.\nWhat's the one thing you always forget to put on the list?\nSend this to the friend who shops without a list.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: 1lenore (CC BY 2.0) via Openverse.\n#mealplan #pantrycooking #foodwaste",
+      "hashtags": [
+        "#mealplan",
+        "#pantrycooking",
+        "#foodwaste"
+      ],
+      "assets": [
+        "site/media/posts/forq-017/slide-01.jpg",
+        "site/media/posts/forq-017/slide-02.jpg",
+        "site/media/posts/forq-017/slide-03.jpg"
+      ],
+      "slides": 3,
+      "format": "reaction",
       "status": "waiting_for_henry",
       "note": "Do not post until Henry approves this post id in data/approvals.json."
     }

@@ -1183,6 +1183,83 @@
           "url": "https://x.com/GloryOfMind/status/2137837564593918385"
         }
       ]
+    },
+    {
+      "id": "forq-017",
+      "idea": "Since when can a shopping list do this",
+      "format": "reaction",
+      "idea_key": "shock-list-magic",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-31",
+        "time": "18:00"
+      },
+      "audience": "For anyone who writes the shopping list from memory.",
+      "argue": "Ten years of cooking still ends in the same list every week.",
+      "claim": "Nine seconds: the week's dinners become one shopping list with the pantry already subtracted.",
+      "question": "What's the one thing you always forget to put on the list?",
+      "send_to": "Send this to the friend who shops without a list.",
+      "skeleton_of": "tiktok-dafinafitness",
+      "skeleton_note": "Hook + reaction: a face reacts first, then the one magic action in 9 seconds. New text, new photo.",
+      "hook_fields": {
+        "plain": "Since when can a shopping list do this",
+        "numbered": "9 seconds. One shopping list.",
+        "pov": "POV: your pantry writes the list",
+        "who": "For anyone who shops without a list",
+        "number": "23 items, 4 you already own",
+        "beforeafter": "Before: a guess. After: one list.",
+        "question": "What did you forget on the list today?",
+        "argue": "Ten years of cooking, same list every week",
+        "command": "Let the pantry write your list",
+        "reaction": "me: ten years of cooking, same list",
+        "story": "I let an app write my shopping list",
+        "curiosity": "Since when can a list do this?"
+      },
+      "slides": [
+        {
+          "type": "reaction",
+          "photo": "openverse-spice-tins-before.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "sub": "your list writes itself"
+        },
+        {
+          "type": "text_card",
+          "theme": "green",
+          "big": "4",
+          "headline": "items you already own",
+          "sub": "The pantry is subtracted first.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone who writes the shopping list from memory. Ten years of cooking still ends in the same list every week. Forq turns this week's dinners into one list, with 4 items already at home subtracted before you shop. Free, no account.",
+        "hashtags": [
+          "#mealplan",
+          "#pantrycooking",
+          "#foodwaste"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: 1lenore (CC BY 2.0) via Openverse."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Shop screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        },
+        {
+          "label": "Spice cupboard photo: 1lenore, CC BY 2.0",
+          "url": "https://www.flickr.com/photos/80522246@N00/4600799366"
+        }
+      ],
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
     }
   ]
 }

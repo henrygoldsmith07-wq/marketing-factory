@@ -81,8 +81,8 @@
           "time": "18:00",
           "iso": "2026-12-31T18:00:00.000Z",
           "label": "Thu 31 Dec · 18:00",
-          "status": "open",
-          "post_id": null
+          "status": "waiting",
+          "post_id": "forq-017"
         }
       ]
     },
@@ -191,6 +191,6 @@
       ]
     }
   ],
-  "filled": 7,
-  "open": 13
+  "filled": 8,
+  "open": 12
 }
