@@ -1,0 +1,844 @@
+{
+  "post_id": "forq-016",
+  "generated_at": "2026-12-31T15:53:56.656Z",
+  "slides": [
+    {
+      "n": 1,
+      "type": "listicle_cover",
+      "file": "media/posts/forq-016/slide-01.jpg",
+      "headline": "POV: your phone gets useful in 2027",
+      "sub": "our own apps · free to try",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · FLEET LIST",
+            "x": 64,
+            "y": 150,
+            "w": 343,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#f2b45f",
+            "bg": "#14120e",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "POV: your phone gets useful in 2027",
+            "x": 60,
+            "y": 214,
+            "w": 950,
+            "h": 371,
+            "fontSize": 130,
+            "fg": "#f7f3e8",
+            "bg": "#14120e",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "our own apps · free to try",
+            "x": 64,
+            "y": 690,
+            "w": 896,
+            "h": 50,
+            "fontSize": 40,
+            "fg": "#cfc8b8",
+            "bg": "#14120e",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#f7f3e8",
+            "bg": "#14120e",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "food-shopping-os.vercel.app",
+            "x": 649,
+            "y": 1736,
+            "w": 368,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#9a9384",
+            "bg": "#14120e",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-02.jpg",
+      "headline": "Arise",
+      "sub": "Training, levelled up",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "1 of 9",
+            "x": 929,
+            "y": 150,
+            "w": 87,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Arise",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Training, levelled up",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "A training log with scheduled programs and honest progression math. Plan your week, start a workout and see your progress add up. Your data stays on your device, with no account.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 210,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-03.jpg",
+      "headline": "Revise",
+      "sub": "Revision that knows what's next",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "2 of 9",
+            "x": 923,
+            "y": 150,
+            "w": 93,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Revise",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Revision that knows what's next",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "WJEC A-level revision that tells you the one thing to do next. Spaced repetition, exam-style practice with examiner marking and a plan that rebuilds itself when you miss a day.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 210,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-04.jpg",
+      "headline": "Draftwise",
+      "sub": "Everything you write, kept private",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "3 of 9",
+            "x": 923,
+            "y": 150,
+            "w": 93,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Draftwise",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Everything you write, kept private",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "A private, local-first writing workspace with optional AI suggestions. Your drafts live on your device and the assistant only steps in when you ask. No account, no cloud.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 210,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-05.jpg",
+      "headline": "Pulse",
+      "sub": "Your data, on your terms",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "4 of 9",
+            "x": 921,
+            "y": 150,
+            "w": 95,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Pulse",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Your data, on your terms",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "A privacy-first personal analytics and experimentation engine. Everything runs in your browser and is encrypted under your passphrase. Try the demo with a synthetic person before you add anything of your own.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 210,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-06.jpg",
+      "headline": "Forq",
+      "sub": "Meals planned, shopping list sorted",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "5 of 9",
+            "x": 923,
+            "y": 150,
+            "w": 93,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Forq",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Meals planned, shopping list sorted",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "Tell Forq what you are eating and it works out what to buy. It subtracts what is already in your pantry, then builds one shopping list for the week. Free, no account, and it helps you waste less.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 210,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 7,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-07.jpg",
+      "headline": "Road Ready",
+      "sub": "Pass your driving test",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "6 of 9",
+            "x": 923,
+            "y": 150,
+            "w": 93,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Road Ready",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Pass your driving test",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "Practice questions, mock exams, road sign flashcards and progress tracking. It reads every question aloud so you can revise hands-free, and picks up where you left off.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 210,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-08.jpg",
+      "headline": "Daily Debate",
+      "sub": "Make your case, then sharpen it",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "7 of 9",
+            "x": 925,
+            "y": 150,
+            "w": 91,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Daily Debate",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Make your case, then sharpen it",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "Argue a motion against an AI opponent and get one weakness to fix. Rewrite that move and try again, in about four minutes a day. Free, with no account needed to try.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 158,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 9,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-09.jpg",
+      "headline": "SixthStep",
+      "sub": "Your next step starts here",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "8 of 9",
+            "x": 923,
+            "y": 150,
+            "w": 93,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "SixthStep",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Your next step starts here",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "Find work experience, make sense of opportunities and build your future. Made for UK sixth form students, with a calendar to track deadlines and plan what comes next.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 158,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "type": "listicle_app",
+      "file": "media/posts/forq-016/slide-10.jpg",
+      "headline": "Solstice Calendar",
+      "sub": "A fast calendar with no account",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "9 of 9",
+            "x": 923,
+            "y": 150,
+            "w": 93,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Solstice Calendar",
+            "x": 202,
+            "y": 140,
+            "w": 758,
+            "h": 86,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "A fast calendar with no account",
+            "x": 204,
+            "y": 238,
+            "w": 766,
+            "h": 41,
+            "fontSize": 34,
+            "fg": "#5a5346",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "body",
+            "text": "A local-first calendar with drag and drop, recurring events and natural-language quick add. No account, no server and no tracking, and it imports and exports .ics files.",
+            "x": 64,
+            "y": 372,
+            "w": 944,
+            "h": 158,
+            "fontSize": 37,
+            "fg": "#2a2721",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq · fleet list",
+            "x": 64,
+            "y": 1720,
+            "w": 230,
+            "h": 60,
+            "fontSize": 40,
+            "fg": "#17150f",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "free to try · no card",
+            "x": 777,
+            "y": 1736,
+            "w": 239,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f4efe4",
+            "rightSafe": null
+          }
+        ]
+      }
+    }
+  ]
+}

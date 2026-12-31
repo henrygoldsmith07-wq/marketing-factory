@@ -1,0 +1,1265 @@
+{
+  "app": "forq",
+  "batch": "forq-batch-1",
+  "created_at": "2026-12-29",
+  "note": "Editorial briefs for Forq's first batch: 15 posts across Found, Writing, Making and Waiting for you. Every number and dish name comes from the live Forq demo week on 29 Dec 2026 (see data/apps.json facts). Text is original; skeleton_of cites the real post whose shape we copied, never its words.",
+  "briefs": [
+    {
+      "id": "forq-001",
+      "idea": "7 dinners, one list",
+      "format": "slideshow",
+      "idea_key": "week-plan-one-list",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-29",
+        "time": "12:30"
+      },
+      "audience": "For anyone who plans meals and still shops blind.",
+      "argue": "A meal plan without a shopping list is just a wish list.",
+      "claim": "Seven planned dinners become one shopping list, with the pantry already subtracted.",
+      "skeleton_of": "tiktok-heyitsphiaaa",
+      "skeleton_note": "Plain title on the cover, then one dish per slide. New text, new photos, our own product angle.",
+      "hook_fields": {
+        "plain": "7 dinners, one list",
+        "numbered": "7 dinners. One shopping list.",
+        "pov": "POV: the week plans the list",
+        "who": "For anyone who plans meals and shops blind",
+        "number": "7 dinners, 23 items, one list",
+        "beforeafter": "Before: no idea. After: 7 dinners.",
+        "question": "What's for dinner this week?",
+        "argue": "A meal plan without a list is a wish list",
+        "command": "Plan the week, then shop once",
+        "reaction": "me: 7 dinners, one list",
+        "story": "I let an app plan my week",
+        "curiosity": "The list your meal plan should write"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "photo": "unsplash-trays-of-food.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "foot": "For anyone who plans meals and still shops blind"
+        },
+        {
+          "type": "list_item",
+          "photo": "unsplash-chickpea-salmon-bowl.jpg",
+          "headline": "Coconut chickpea curry",
+          "sub": "25 min · £1.10 a serving",
+          "index": "1 of 7"
+        },
+        {
+          "type": "list_item",
+          "photo": "unsplash-fresh-ingredients.jpg",
+          "headline": "Smoky three-bean chilli",
+          "sub": "cook once, eat it twice",
+          "index": "2 of 7"
+        },
+        {
+          "type": "app",
+          "screen": "plan",
+          "headline": "The plan builds the list",
+          "sub": "7 meals planned · about £27.30"
+        },
+        {
+          "type": "text_card",
+          "theme": "green",
+          "big": "23",
+          "headline": "items on one shopping list",
+          "sub": "Pantry already subtracted",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone who plans meals and still shops blind. A meal plan without a shopping list is just a wish list. Forq turns this week's 7 dinners into one 23-item list, with the pantry already subtracted. Free, no account.",
+        "hashtags": [
+          "#mealplan",
+          "#mealprep",
+          "#foodwaste"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photos: Leanna Myers, Sumit Bhatia, Paul Torres on Unsplash."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Plan screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        },
+        {
+          "label": "Forq demo week: Shop screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        }
+      ],
+      "question": "What's the one thing you always buy twice?",
+      "send_to": "Send this to the friend who plans the week and still shops blind.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-002",
+      "idea": "Your pantry already has 4 of them",
+      "format": "slideshow",
+      "idea_key": "pantry-check-4-items",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-29",
+        "time": "18:00"
+      },
+      "audience": "For anyone who buys a second jar of cumin every month.",
+      "argue": "You are probably about to buy something you already own.",
+      "claim": "Forq checks the pantry first: 4 items on this week's list may already be at home.",
+      "skeleton_of": "tiktok-nourishwithrosa",
+      "skeleton_note": "A number on the cover and one item per slide. Our own numbers, photos and copy.",
+      "hook_fields": {
+        "plain": "Your pantry already has 4 of them",
+        "numbered": "23 items. 4 already at home.",
+        "pov": "POV: you check the pantry first",
+        "who": "For anyone who buys a second jar of cumin",
+        "number": "4 items you already own",
+        "beforeafter": "Before: 23 items. After: 4 checked.",
+        "question": "What is already in your kitchen?",
+        "argue": "You are buying what you already own",
+        "command": "Check the pantry before you shop",
+        "reaction": "me: buys a fourth jar of cumin",
+        "story": "I checked my pantry before shopping",
+        "curiosity": "4 things to check before you shop"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "photo": "openverse-pantry-shelf.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "foot": "For anyone who buys a second jar of cumin"
+        },
+        {
+          "type": "text_card",
+          "theme": "ink",
+          "big": "23",
+          "headline": "items on the shopping list",
+          "sub": "Forq checks the pantry first.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "text_card",
+          "theme": "green",
+          "big": "4",
+          "headline": "to check before you buy",
+          "sub": "They may already be at home.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "app",
+          "screen": "list",
+          "headline": "Pantry already subtracted",
+          "sub": "Check pantry before buying · 4 items"
+        },
+        {
+          "type": "text_card",
+          "theme": "oat",
+          "big": "6",
+          "headline": "can wait for a top-up",
+          "sub": "Not needed until later in the week.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone who buys a second jar of cumin every month. You are probably about to buy something you already own. Forq checked this week's list: 23 items, 4 to check against your pantry first, 6 that can wait for a top-up. Free, no account.",
+        "hashtags": [
+          "#pantrycooking",
+          "#mealplan",
+          "#foodwaste"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photos: jules:stonesoup (CC BY 2.0) via Openverse, Ella Olsson on Unsplash."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Shop screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        },
+        {
+          "label": "Pantry photo: jules:stonesoup, CC BY 2.0",
+          "url": "https://www.flickr.com/photos/58367355@N00/4021908176"
+        }
+      ],
+      "question": "What is hiding in your pantry right now?",
+      "send_to": "Send this to the friend who buys a second jar of cumin.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-003",
+      "idea": "POV: you check the pantry first",
+      "format": "reaction",
+      "idea_key": "pov-pantry-first",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-30",
+        "time": "09:00"
+      },
+      "audience": "For anyone whose cupboard has three half-used bags of rice.",
+      "argue": "The cheapest grocery item is the one you already own.",
+      "claim": "A two-minute pantry check before you write the list is the cheapest saving in the shop.",
+      "skeleton_of": "tiktok-dafinafitness",
+      "skeleton_note": "A POV opener that puts the viewer in the moment, then short proof slides. New text, new photos.",
+      "hook_fields": {
+        "plain": "The cheapest item is already at home",
+        "numbered": "3 bags of rice, 0 to buy",
+        "pov": "POV: you check the pantry first",
+        "who": "For anyone with three bags of rice",
+        "number": "4 items you were about to buy twice",
+        "beforeafter": "Before: 23 items. After: 19 items.",
+        "question": "What is already in your cupboard?",
+        "argue": "The cheapest item is the one you own",
+        "command": "Shop your cupboard first",
+        "reaction": "POV: the cupboard says no",
+        "story": "I shopped my cupboard first",
+        "curiosity": "The 4 items you already own"
+      },
+      "slides": [
+        {
+          "type": "reaction",
+          "photo": "openverse-spice-tins-before.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "sub": "the list gets shorter"
+        },
+        {
+          "type": "text_card",
+          "theme": "green",
+          "big": "4",
+          "headline": "items to check before you buy",
+          "sub": "Your pantry may already cover them.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone whose cupboard has three half-used bags of rice. The cheapest grocery item is the one you already own. Forq flags 4 items on this week's list to check against your pantry before you buy them twice. Free, no account.",
+        "hashtags": [
+          "#pantrycooking",
+          "#groceryshopping",
+          "#foodwaste"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: 1lenore (CC BY 2.0) via Openverse."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Shop screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        },
+        {
+          "label": "Spice cupboard photo: 1lenore, CC BY 2.0",
+          "url": "https://www.flickr.com/photos/80522246@N00/4600799366"
+        }
+      ],
+      "question": "What is the oldest thing in your cupboard?",
+      "send_to": "Send this to the friend with three half-used bags of rice.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-004",
+      "idea": "£27.30 for the week",
+      "format": "before_after",
+      "idea_key": "week-cost-27",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-30",
+        "time": "12:30"
+      },
+      "audience": "For anyone trying to eat well on a budget this week.",
+      "argue": "A week of dinners costs less than a takeaway if you plan it.",
+      "claim": "Forq's demo week: 7 dinners planned for about £27.30, from £1.10 a person.",
+      "skeleton_of": "tiktok-jalalsamfit",
+      "skeleton_note": "Number-led meal prep list with cost per dish. Our own numbers, photos and copy.",
+      "hook_fields": {
+        "plain": "£27.30 for the week",
+        "numbered": "7 dinners for about £27.30",
+        "pov": "POV: dinner is planned for the week",
+        "who": "For anyone eating well on a budget",
+        "number": "£27.30 for 7 dinners",
+        "beforeafter": "Before: takeaway. After: £27.30 a week.",
+        "question": "Can 7 dinners cost under £28?",
+        "argue": "A week of dinners costs less than a takeaway",
+        "command": "Plan seven dinners, then shop once",
+        "reaction": "me: £27.30 for the whole week",
+        "story": "I planned 7 dinners for £27.30",
+        "curiosity": "7 dinners for about £27.30"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "photo": "unsplash-fresh-ingredients.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "foot": "For anyone trying to eat well on a budget"
+        },
+        {
+          "type": "before_after",
+          "before_label": "BEFORE",
+          "before_text": "6pm. No idea what's for dinner.",
+          "after_label": "AFTER",
+          "after_text": "7 dinners on the calendar."
+        },
+        {
+          "type": "app",
+          "screen": "plan",
+          "headline": "This week's food: about £27.30",
+          "sub": "7 meals planned · week is full"
+        },
+        {
+          "type": "text_card",
+          "theme": "green",
+          "big": "£27.30",
+          "headline": "for seven planned dinners",
+          "sub": "From £1.10 a person.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone trying to eat well on a budget this week. A week of dinners costs less than a takeaway if you plan it. Forq's demo week: 7 dinners planned for about £27.30, from £1.10 a person. Free, no account.",
+        "hashtags": [
+          "#budgetmeals",
+          "#mealplan",
+          "#mealprep"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: Paul Torres on Unsplash."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Plan screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        },
+        {
+          "label": "Forq demo week: Week screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        }
+      ],
+      "question": "What is your weekly food shop total?",
+      "send_to": "Send this to the friend trying to eat well on a budget.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-005",
+      "idea": "One more jar of cumin",
+      "format": "meme",
+      "idea_key": "one-more-jar-cumin",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-30",
+        "time": "18:00"
+      },
+      "audience": "For anyone who buys cumin every single shop.",
+      "argue": "Your spice rack is not a shopping list.",
+      "claim": "Check what you already own before the list gets written.",
+      "skeleton_of": "tiktok-nourishwithrosa",
+      "skeleton_note": "Meme format (not a slideshow): one photo, two lines of text, no product pitch on the image. New text and photo.",
+      "hook_fields": {
+        "plain": "One more jar of cumin",
+        "numbered": "3 jars of cumin, 0 needed",
+        "pov": "POV: the spice rack is full",
+        "who": "For anyone who buys cumin every shop",
+        "number": "4 jars of cumin, 0 empty",
+        "beforeafter": "Before: cumin. After: cumin.",
+        "question": "Why do I own four jars of cumin?",
+        "argue": "Your spice rack is not a shopping list",
+        "command": "Check the spice rack first",
+        "reaction": "me: one more jar of cumin",
+        "story": "I found three jars of cumin",
+        "curiosity": "The jar you already own"
+      },
+      "slides": [
+        {
+          "type": "meme",
+          "photo": "openverse-cumin-powder.jpg",
+          "bottom": "me, in the shop: one more jar"
+        }
+      ],
+      "caption": {
+        "body": "For anyone who buys cumin every single shop. Your spice rack is not a shopping list. Forq checks what is already in your kitchen before it writes the list. Free, no account.",
+        "hashtags": [
+          "#pantry",
+          "#foodwaste",
+          "#mealplan"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: François Nguyen, Cumin powder (CC BY 2.0) via Wikimedia Commons."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Shop screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        },
+        {
+          "label": "Cumin photo: François Nguyen, CC BY 2.0",
+          "url": "https://commons.wikimedia.org/w/index.php?curid=145182461"
+        }
+      ],
+      "question": "How many jars of cumin do you own?",
+      "send_to": "Send this to the friend who buys cumin every single shop.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-006",
+      "idea": "Check the pantry before you shop",
+      "format": "before_after",
+      "idea_key": "check-pantry-first",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-31",
+        "time": "09:00"
+      },
+      "audience": "For anyone who writes the shopping list before opening the cupboard.",
+      "argue": "Most shopping lists are written before checking what you already have.",
+      "claim": "Forq flags the items on your list to check against your pantry before you buy them twice.",
+      "skeleton_of": "tiktok-kaitlindelro",
+      "skeleton_note": "Before/after two-panel slide, then proof. Our own text, photos and numbers.",
+      "hook_fields": {
+        "plain": "Check the pantry before you shop",
+        "numbered": "23 items. 4 to check first.",
+        "pov": "POV: you open the cupboard first",
+        "who": "For anyone who writes the list first",
+        "number": "4 items to check before you buy",
+        "beforeafter": "Before: list first. After: pantry first.",
+        "question": "Did you check the cupboard first?",
+        "argue": "Most lists are written before the cupboard",
+        "command": "Open the cupboard before the list",
+        "reaction": "me: writes the list, buys it twice",
+        "story": "I checked the cupboard before shopping",
+        "curiosity": "The 4 items to check first"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "photo": "openverse-crossed-out-list.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "foot": "For anyone who writes the list first"
+        },
+        {
+          "type": "before_after",
+          "before_label": "BEFORE",
+          "before_text": "Write the list. Buy it all.",
+          "after_label": "AFTER",
+          "after_text": "Check the pantry. Buy less."
+        },
+        {
+          "type": "app",
+          "screen": "list",
+          "headline": "Check pantrey before buying",
+          "sub": "4 items on this week's 23-item list"
+        },
+        {
+          "type": "text_card",
+          "theme": "green",
+          "big": "4",
+          "headline": "items to check before you buy",
+          "sub": "You may already own them.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone who writes the shopping list before opening the cupboard. Most shopping lists are written before checking what you already have. Forq flags 4 items on this week's 23-item list to check against your pantry first. Free, no account.",
+        "hashtags": [
+          "#shoppinglist",
+          "#pantry",
+          "#foodwaste"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: MStewartPhotography (CC BY 2.0) via Openverse."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Shop screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        },
+        {
+          "label": "Crossed-out list photo: MStewartPhotography, CC BY 2.0",
+          "url": "https://www.flickr.com/photos/54272203@N03/6195718653"
+        }
+      ],
+      "question": "Do you check the cupboard before writing the list?",
+      "send_to": "Send this to the friend who writes the list first.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-007",
+      "idea": "What's for dinner? Seven answers.",
+      "format": "slideshow",
+      "idea_key": "seven-dinner-answers",
+      "stage": "making",
+      "build_slides": 4,
+      "audience": "For anyone who gets to 6pm with no idea what's for dinner.",
+      "argue": "Deciding what's for dinner should take one look, not twenty minutes.",
+      "claim": "Seven dinners on the calendar, one list, pantry subtracted — so 6pm has an answer.",
+      "skeleton_of": "tiktok-emmaa-photos",
+      "skeleton_note": "Cover photo, then one dish per slide with a short label. New text, new photos.",
+      "hook_fields": {
+        "plain": "What's for dinner? Seven answers.",
+        "numbered": "7 dinners. No 6pm panic.",
+        "pov": "POV: 6pm and dinner is planned",
+        "who": "For anyone stuck at 6pm",
+        "number": "7 dinners, 0 decisions at 6pm",
+        "beforeafter": "Before: 6pm panic. After: 7 dinners.",
+        "question": "What's for dinner tonight?",
+        "argue": "Dinner panic is a planning problem",
+        "command": "Plan dinner before 6pm",
+        "reaction": "me at 6pm: what's for dinner?",
+        "story": "I planned seven dinners in advance",
+        "curiosity": "Seven answers to what's for dinner"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "photo": "unsplash-meal-prep-containers.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "foot": "For anyone stuck at 6pm with no idea"
+        },
+        {
+          "type": "list_item",
+          "photo": "unsplash-chickpea-salmon-bowl.jpg",
+          "headline": "Coconut chickpea curry",
+          "sub": "25 min · £1.10 a serving",
+          "index": "1 of 7"
+        },
+        {
+          "type": "list_item",
+          "photo": "unsplash-fresh-ingredients.jpg",
+          "headline": "Smoky three-bean chilli",
+          "sub": "cook once, eat it twice",
+          "index": "2 of 7"
+        },
+        {
+          "type": "app",
+          "screen": "plan",
+          "headline": "Seven dinners on the calendar",
+          "sub": "Dinners planned 7 of 7 · week is full"
+        },
+        {
+          "type": "list_item",
+          "photo": "unsplash-rice-chickpea-bowl.jpg",
+          "headline": "Teriyaki salmon bowls",
+          "sub": "from the same week plan",
+          "index": "3 of 7"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone who gets to 6pm with no idea what's for dinner. Deciding what's for dinner should take one look, not twenty minutes. Seven dinners on the calendar, one list, pantry subtracted. Free, no account.",
+        "hashtags": [
+          "#dinnerideas",
+          "#mealplan",
+          "#mealprep"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photos: Ella Olsson, Sumit Bhatia, Paul Torres on Unsplash."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Plan screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        }
+      ],
+      "question": "What is your 6pm backup dinner?",
+      "send_to": "Send this to the friend who never knows what's for dinner.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-008",
+      "idea": "29% of dinner is already in your kitchen",
+      "format": "slideshow",
+      "idea_key": "pantry-percentage-29",
+      "stage": "making",
+      "build_slides": 3,
+      "audience": "For anyone who opens the fridge and sees nothing to eat.",
+      "argue": "You don't need a bigger shop; you need to use what you have.",
+      "claim": "Forq shows 29% of tonight's curry is already in your kitchen — 50% for the tofu swap.",
+      "skeleton_of": "tiktok-miheirasmeals",
+      "skeleton_note": "One number per slide, fixed visual series. Our own numbers, photos and copy.",
+      "hook_fields": {
+        "plain": "29% of dinner is already at home",
+        "numbered": "29% there. 50% for the swap.",
+        "pov": "POV: dinner is 29% in your kitchen",
+        "who": "For anyone who sees nothing to eat",
+        "number": "29% of dinner is already home",
+        "beforeafter": "Before: nothing to eat. After: 29% there.",
+        "question": "How much of dinner do you already own?",
+        "argue": "You don't need a bigger shop",
+        "command": "Cook what is already in your kitchen",
+        "reaction": "me: opens fridge, sees nothing",
+        "story": "I cooked what was already at home",
+        "curiosity": "29% of tonight's dinner is home"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "photo": "unsplash-fridge-containers.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "foot": "For anyone who opens the fridge and sees nothing"
+        },
+        {
+          "type": "text_card",
+          "theme": "green",
+          "big": "29%",
+          "headline": "already in your kitchen",
+          "sub": "Coconut chickpea curry · tonight",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "text_card",
+          "theme": "oat",
+          "big": "50%",
+          "headline": "for the tofu swap",
+          "sub": "Firm tofu in soy & ginger · 25 min",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "app",
+          "screen": "week",
+          "headline": "Tonight — on your plan",
+          "sub": "29% already in your kitchen"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone who opens the fridge and sees nothing to eat. You don't need a bigger shop; you need to use what you have. Forq showed 29% of tonight's curry is already in the kitchen, and 50% of the tofu swap. Free, no account.",
+        "hashtags": [
+          "#usewhatyouhave",
+          "#mealplan",
+          "#foodwaste"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: Ello on Unsplash."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Week screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        }
+      ],
+      "question": "What is already in your kitchen tonight?",
+      "send_to": "Send this to the friend who opens the fridge and sees nothing.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-009",
+      "idea": "2009 recipes. Nothing to cook.",
+      "format": "reaction",
+      "idea_key": "recipes-nothing-to-cook",
+      "stage": "making",
+      "build_slides": 2,
+      "audience": "For anyone with a folder of saved recipes and nothing planned.",
+      "argue": "More recipes doesn't help if you don't know what to cook tonight.",
+      "claim": "Forq's 2,009-recipe library starts from what is already in your kitchen, not from browsing.",
+      "skeleton_of": "tiktok-simple-fuel",
+      "skeleton_note": "Reaction opener, then proof slides with the real numbers. New text, new photos.",
+      "hook_fields": {
+        "plain": "2009 recipes. Nothing to cook.",
+        "numbered": "2009 recipes. 0 ideas for tonight.",
+        "pov": "POV: 2009 recipes, still ordering out",
+        "who": "For anyone with 2009 saved recipes",
+        "number": "2009 recipes in the library",
+        "beforeafter": "Before: scrolling recipes. After: cooking.",
+        "question": "Why do 2009 recipes not help?",
+        "argue": "More recipes doesn't mean dinner is decided",
+        "command": "Start from what you already have",
+        "reaction": "me: 2009 recipes, orders a takeaway",
+        "story": "I had 2009 recipes and no dinner",
+        "curiosity": "2009 recipes, nothing to cook"
+      },
+      "slides": [
+        {
+          "type": "reaction",
+          "photo": "unsplash-vegetable-dish.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "sub": "824 of them are dinner"
+        },
+        {
+          "type": "text_card",
+          "theme": "ink",
+          "big": "2009",
+          "headline": "recipes in the library",
+          "sub": "824 of them are dinner.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "app",
+          "screen": "recipes",
+          "headline": "Show what I can cook now",
+          "sub": "Starts from what you already have"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone with a folder of saved recipes and nothing planned. More recipes doesn't help if you don't know what to cook tonight. Forq's library has 2,009 recipes (824 dinners) and starts from what is already in your kitchen. Free, no account.",
+        "hashtags": [
+          "#recipes",
+          "#mealplan",
+          "#homecooking"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: Hermes Rivera on Unsplash."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Recipes screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        }
+      ],
+      "question": "How many recipes have you saved and never cooked?",
+      "send_to": "Send this to the friend with 200 saved recipes and no dinner.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-010",
+      "idea": "The £25 week",
+      "format": "slideshow",
+      "idea_key": "the-25-pound-week",
+      "stage": "writing",
+      "write_hooks": 10,
+      "hook_planned": "The £25 week",
+      "audience": "For anyone doing a £25 food shop this week.",
+      "argue": "£25 is enough for a week of dinners if you shop from a list.",
+      "claim": "Plan seven dinners, subtract the pantry, and one list keeps the week near £25.",
+      "skeleton_of": "tiktok-success-fitness",
+      "skeleton_note": "A week of dinners with a cost attached. Our own text and numbers.",
+      "hook_fields": {
+        "plain": "The £25 week",
+        "numbered": "7 dinners. About £25. One list.",
+        "pov": "POV: your food shop is £25",
+        "who": "For anyone doing a £25 food shop",
+        "number": "7 dinners for about £25",
+        "beforeafter": "Before: £60 shop. After: £25 week.",
+        "question": "Can a week of dinners cost £25?",
+        "argue": "£25 is enough for a week of dinners",
+        "command": "Shop from a list for one week",
+        "reaction": "me: £25 for the whole week",
+        "story": "I did a £25 food shop",
+        "curiosity": "The £25 week, planned"
+      },
+      "question": "What is the most you would spend on a week of dinners?",
+      "send_to": "Send this to the friend doing a £25 food shop this week.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-011",
+      "idea": "Three half-used bags of rice",
+      "format": "story",
+      "idea_key": "three-bags-of-rice",
+      "stage": "writing",
+      "write_hooks": 8,
+      "hook_planned": "Three half-used bags of rice",
+      "audience": "For anyone whose cupboard has three half-used bags of rice.",
+      "argue": "The cheapest grocery item is the one you already own.",
+      "claim": "A story about shopping the cupboard first and buying less.",
+      "skeleton_of": "tiktok-kaitlindelro",
+      "skeleton_note": "Story-in-photos: one moment per slide, short captions. New story and photos.",
+      "hook_fields": {
+        "plain": "Three half-used bags of rice",
+        "numbered": "3 bags of rice. 1 shop skipped.",
+        "pov": "POV: the cupboard feeds you first",
+        "who": "For anyone with three bags of rice",
+        "number": "3 bags of rice, 0 to buy",
+        "beforeafter": "Before: buy rice. After: found three.",
+        "question": "How many bags of rice do you own?",
+        "argue": "The cheapest item is the one you own",
+        "command": "Cook the cupboard first",
+        "reaction": "me: buys rice, owns three bags",
+        "story": "I found three bags of rice",
+        "curiosity": "Three bags of rice, one skipped shop"
+      },
+      "question": "What is the oldest bag in your cupboard?",
+      "send_to": "Send this to the friend with three half-used bags of rice.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-012",
+      "idea": "Shop the cupboard first",
+      "format": "slideshow",
+      "idea_key": "shop-cupboard-first",
+      "stage": "writing",
+      "write_hooks": 6,
+      "hook_planned": "Shop the cupboard first",
+      "audience": "For anyone who wants to spend less at the till.",
+      "argue": "Two minutes in the kitchen saves twenty at the till.",
+      "claim": "Check the pantry before the list; the list gets shorter.",
+      "skeleton_of": "tiktok-pips-clips",
+      "skeleton_note": "Photo-diary list of what is already at home. New text and photos.",
+      "hook_fields": {
+        "plain": "Shop the cupboard first",
+        "numbered": "3 checks before you shop",
+        "pov": "POV: the cupboard goes shopping first",
+        "who": "For anyone who wants a smaller shop",
+        "number": "2 minutes in the kitchen, 20 saved",
+        "beforeafter": "Before: shop. After: cupboard first.",
+        "question": "What is already in your kitchen?",
+        "argue": "Two minutes in the kitchen saves twenty",
+        "command": "Check the cupboard before the list",
+        "reaction": "me: shopping the cupboard first",
+        "story": "I shopped my kitchen before the shop",
+        "curiosity": "The shop that starts in your kitchen"
+      },
+      "question": "What is the first thing you check before shopping?",
+      "send_to": "Send this to the friend who wants a smaller shop.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-013",
+      "idea": "What I actually cooked this week",
+      "format": "slideshow",
+      "idea_key": "what-i-actually-cooked",
+      "stage": "found",
+      "hook_planned": "What I actually cooked this week",
+      "audience": "For anyone who plans more than they cook.",
+      "argue": "A plan you don't cook is just a list of good intentions.",
+      "claim": "A photo diary of what actually got cooked from the week's plan.",
+      "skeleton_of": "tiktok-dominiquevjohn",
+      "skeleton_note": "Photo diary: one plate per slide, same angle. New photos and copy.",
+      "hook_fields": {
+        "plain": "What I actually cooked this week",
+        "numbered": "7 dinners. 5 actually cooked.",
+        "pov": "POV: you actually cooked the plan",
+        "who": "For anyone who plans more than they cook",
+        "number": "5 of 7 dinners actually cooked",
+        "beforeafter": "Before: a plan. After: dinner.",
+        "question": "Did you cook what you planned?",
+        "argue": "A plan you don't cook is a wish list",
+        "command": "Cook one thing from the plan today",
+        "reaction": "me: planned 7, cooked 2",
+        "story": "I tracked what I actually cooked",
+        "curiosity": "What actually got cooked this week"
+      },
+      "question": "Did you cook what you planned this week?",
+      "send_to": "Send this to the friend who plans more than they cook.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-014",
+      "idea": "6pm dinner panic",
+      "format": "meme",
+      "idea_key": "six-pm-dinner-panic",
+      "stage": "found",
+      "hook_planned": "6pm dinner panic",
+      "audience": "For anyone who gets to 6pm with no idea what's for dinner.",
+      "argue": "Dinner panic is a planning problem, not a cooking problem.",
+      "claim": "A meme about the 6pm stare into the fridge.",
+      "skeleton_of": "tiktok-dafinafitness",
+      "skeleton_note": "Single-image meme. New text and photo.",
+      "hook_fields": {
+        "plain": "6pm dinner panic",
+        "numbered": "6pm. 0 ideas. 1 fridge.",
+        "pov": "POV: it's 6pm and the fridge is empty",
+        "who": "For anyone stuck at 6pm",
+        "number": "0 ideas at 6pm",
+        "beforeafter": "Before: 6pm. After: 6pm panic.",
+        "question": "Why is dinner always a 6pm surprise?",
+        "argue": "Dinner panic is a planning problem",
+        "command": "Decide dinner before 6pm",
+        "reaction": "me at 6pm: staring into the fridge",
+        "story": "I stopped the 6pm dinner panic",
+        "curiosity": "The 6pm fridge stare"
+      },
+      "question": "What is your 6pm emergency dinner?",
+      "send_to": "Send this to the friend who stares into the fridge at 6pm.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-015",
+      "idea": "Leftovers you'll actually eat",
+      "format": "slideshow",
+      "idea_key": "leftovers-youll-eat",
+      "stage": "found",
+      "hook_planned": "Leftovers you'll actually eat",
+      "audience": "For anyone who throws away leftovers every week.",
+      "argue": "Cook once, eat twice only works if the second meal is planned too.",
+      "claim": "Plan the second meal when you cook the first, and leftovers get eaten.",
+      "skeleton_of": "tiktok-success-fitness",
+      "skeleton_note": "One dish, then its second life. New text and photos.",
+      "hook_fields": {
+        "plain": "Leftovers you'll actually eat",
+        "numbered": "1 dinner, 2 meals, 0 waste",
+        "pov": "POV: leftovers get eaten this week",
+        "who": "For anyone who bins leftovers",
+        "number": "2 meals from 1 dinner",
+        "beforeafter": "Before: binned. After: lunch.",
+        "question": "Why do leftovers never get eaten?",
+        "argue": "Cook once, eat twice needs a plan",
+        "command": "Plan the second meal too",
+        "reaction": "me: cooks once, eats twice",
+        "story": "I planned the leftovers first",
+        "curiosity": "The leftover that becomes lunch"
+      },
+      "question": "What leftover actually gets eaten in your house?",
+      "send_to": "Send this to the friend who bins leftovers every week.",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    },
+    {
+      "id": "forq-016",
+      "idea": "9 apps to download before 2027",
+      "format": "listicle",
+      "idea_key": "fleet-listicle-2027",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-31",
+        "time": "12:30"
+      },
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London",
+      "audience": "For anyone planning 2027 on their phone.",
+      "argue": "The best apps are free and need no account.",
+      "claim": "Nine free apps from our own shelf, each with one job and one strong visual idea.",
+      "question": "Which app are you trying first in 2027?",
+      "send_to": "Send this to the friend who starts every year with a fresh home screen.",
+      "skeleton_of": "fleet-listicle",
+      "skeleton_note": "Cover with huge type, then one slide per app: icon + name masthead, 3–6 word tagline, 2–3 sentences, two real phone screenshots on paper. New words, our own apps, real icons and screens.",
+      "hook_fields": {
+        "plain": "9 apps to download before 2027",
+        "numbered": "9 free apps to try in 2027",
+        "pov": "POV: your phone gets useful in 2027",
+        "who": "For anyone planning 2027 on a phone",
+        "number": "9 apps worth keeping in 2027",
+        "beforeafter": "Before: 20 tabs. After: 9 apps.",
+        "question": "Which apps are worth keeping in 2027?",
+        "argue": "The best apps are free and need no account",
+        "command": "Try these 9 apps before 2027",
+        "reaction": "me: 9 apps, 0 subscriptions",
+        "story": "I tried 9 apps for 2027",
+        "curiosity": "The 9 apps worth keeping in 2027"
+      },
+      "slides": [
+        {
+          "type": "listicle_cover",
+          "kicker": "FORQ · FLEET LIST",
+          "sub": "our own apps · free to try",
+          "shots": [
+            "media/app/fleet/arise-1.png",
+            "media/app/forq/week.jpg",
+            "media/app/fleet/daily-debate-2.png"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "1 of 9",
+          "app_name": "Arise",
+          "icon": "media/app/fleet/arise-icon.png",
+          "tagline": "Training, levelled up",
+          "body": "A training log with scheduled programs and honest progression math. Plan your week, start a workout and see your progress add up. Your data stays on your device, with no account.",
+          "shots": [
+            "media/app/fleet/arise-1.png",
+            "media/app/fleet/arise-2.png"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "2 of 9",
+          "app_name": "Revise",
+          "icon": "media/app/fleet/revise-icon.png",
+          "tagline": "Revision that knows what's next",
+          "body": "WJEC A-level revision that tells you the one thing to do next. Spaced repetition, exam-style practice with examiner marking and a plan that rebuilds itself when you miss a day.",
+          "shots": [
+            "media/app/fleet/revise-1.png",
+            "media/app/fleet/revise-2.png"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "3 of 9",
+          "app_name": "Draftwise",
+          "icon": "media/app/fleet/draftwise-icon.png",
+          "tagline": "Everything you write, kept private",
+          "body": "A private, local-first writing workspace with optional AI suggestions. Your drafts live on your device and the assistant only steps in when you ask. No account, no cloud.",
+          "shots": [
+            "media/app/fleet/draftwise-1.png",
+            "media/app/fleet/draftwise-2.png"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "4 of 9",
+          "app_name": "Pulse",
+          "icon": "media/app/fleet/pulse-icon.svg",
+          "tagline": "Your data, on your terms",
+          "body": "A privacy-first personal analytics and experimentation engine. Everything runs in your browser and is encrypted under your passphrase. Try the demo with a synthetic person before you add anything of your own.",
+          "shots": [
+            "media/app/fleet/pulse-1.png",
+            "media/app/fleet/pulse-2.png"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "5 of 9",
+          "app_name": "Forq",
+          "icon": "media/app/fleet/forq-icon.png",
+          "tagline": "Meals planned, shopping list sorted",
+          "body": "Tell Forq what you are eating and it works out what to buy. It subtracts what is already in your pantry, then builds one shopping list for the week. Free, no account, and it helps you waste less.",
+          "shots": [
+            "media/app/forq/week.jpg",
+            "media/app/forq/plan.jpg"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "6 of 9",
+          "app_name": "Road Ready",
+          "icon": "media/app/fleet/road-ready-icon.png",
+          "tagline": "Pass your driving test",
+          "body": "Practice questions, mock exams, road sign flashcards and progress tracking. It reads every question aloud so you can revise hands-free, and picks up where you left off.",
+          "shots": [
+            "media/app/fleet/road-ready-2.png",
+            "media/app/fleet/road-ready-1.png"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "7 of 9",
+          "app_name": "Daily Debate",
+          "icon": "media/app/fleet/daily-debate-icon.png",
+          "tagline": "Make your case, then sharpen it",
+          "body": "Argue a motion against an AI opponent and get one weakness to fix. Rewrite that move and try again, in about four minutes a day. Free, with no account needed to try.",
+          "shots": [
+            "media/app/fleet/daily-debate-1.png",
+            "media/app/fleet/daily-debate-2.png"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "8 of 9",
+          "app_name": "SixthStep",
+          "icon": "media/app/fleet/sixthstep-icon.svg",
+          "tagline": "Your next step starts here",
+          "body": "Find work experience, make sense of opportunities and build your future. Made for UK sixth form students, with a calendar to track deadlines and plan what comes next.",
+          "shots": [
+            "media/app/fleet/sixthstep-1.png",
+            "media/app/fleet/sixthstep-2.png"
+          ]
+        },
+        {
+          "type": "listicle_app",
+          "index": "9 of 9",
+          "app_name": "Solstice Calendar",
+          "icon": "media/app/fleet/solstice-icon.svg",
+          "tagline": "A fast calendar with no account",
+          "body": "A local-first calendar with drag and drop, recurring events and natural-language quick add. No account, no server and no tracking, and it imports and exports .ics files.",
+          "shots": [
+            "media/app/fleet/solstice-1.png",
+            "media/app/fleet/solstice-2.png"
+          ]
+        }
+      ],
+      "caption": {
+        "body": "The best apps are free and need no account. Nine apps from our own shelf, each with one job: train, revise, write, track, plan meals, pass your test, debate, find work experience and keep a calendar. All live now.",
+        "hashtags": [
+          "#apps",
+          "#2027",
+          "#productivity"
+        ],
+        "source_line": "Sources: our own live apps, checked 29 Dec 2026 (all .vercel.app) — icons and screens from the apps themselves."
+      },
+      "sources": [
+        {
+          "label": "Arise",
+          "url": "https://arise-jet-six.vercel.app"
+        },
+        {
+          "label": "Revise",
+          "url": "https://revise-gray.vercel.app"
+        },
+        {
+          "label": "Draftwise",
+          "url": "https://draftwise-black.vercel.app"
+        },
+        {
+          "label": "Pulse",
+          "url": "https://pulse-rosy-seven.vercel.app"
+        },
+        {
+          "label": "Forq",
+          "url": "https://food-shopping-os.vercel.app"
+        },
+        {
+          "label": "Road Ready",
+          "url": "https://road-ready-kappa.vercel.app"
+        },
+        {
+          "label": "Daily Debate",
+          "url": "https://daily-debate-brown.vercel.app"
+        },
+        {
+          "label": "SixthStep",
+          "url": "https://sixthstep.vercel.app"
+        },
+        {
+          "label": "Solstice Calendar",
+          "url": "https://solstice-calendar.vercel.app"
+        },
+        {
+          "label": "Skeleton: @GloryOfMind, 10/10 apps you must download before 2027",
+          "url": "https://x.com/GloryOfMind/status/2137837564593918385"
+        }
+      ]
+    },
+    {
+      "id": "forq-017",
+      "idea": "Since when can a shopping list do this",
+      "format": "reaction",
+      "idea_key": "shock-list-magic",
+      "stage": "waiting",
+      "slot": {
+        "date": "2026-12-31",
+        "time": "18:00"
+      },
+      "audience": "For anyone who writes the shopping list from memory.",
+      "argue": "Ten years of cooking still ends in the same list every week.",
+      "claim": "Nine seconds: the week's dinners become one shopping list with the pantry already subtracted.",
+      "question": "What's the one thing you always forget to put on the list?",
+      "send_to": "Send this to the friend who shops without a list.",
+      "skeleton_of": "tiktok-dafinafitness",
+      "skeleton_note": "Hook + reaction: a face reacts first, then the one magic action in 9 seconds. New text, new photo.",
+      "hook_fields": {
+        "plain": "Since when can a shopping list do this",
+        "numbered": "9 seconds. One shopping list.",
+        "pov": "POV: your pantry writes the list",
+        "who": "For anyone who shops without a list",
+        "number": "23 items, 4 you already own",
+        "beforeafter": "Before: a guess. After: one list.",
+        "question": "What did you forget on the list today?",
+        "argue": "Ten years of cooking, same list every week",
+        "command": "Let the pantry write your list",
+        "reaction": "me: ten years of cooking, same list",
+        "story": "I let an app write my shopping list",
+        "curiosity": "Since when can a list do this?"
+      },
+      "slides": [
+        {
+          "type": "reaction",
+          "photo": "openverse-spice-tins-before.jpg",
+          "kicker": "FORQ · DEMO WEEK",
+          "sub": "your list writes itself"
+        },
+        {
+          "type": "text_card",
+          "theme": "green",
+          "big": "4",
+          "headline": "items you already own",
+          "sub": "The pantry is subtracted first.",
+          "kicker": "FORQ · DEMO WEEK"
+        },
+        {
+          "type": "end",
+          "headline": "Save this for your next shop.",
+          "sub": "Forq · free meal planner, no account"
+        }
+      ],
+      "caption": {
+        "body": "For anyone who writes the shopping list from memory. Ten years of cooking still ends in the same list every week. Forq turns this week's dinners into one list, with 4 items already at home subtracted before you shop. Free, no account.",
+        "hashtags": [
+          "#mealplan",
+          "#pantrycooking",
+          "#foodwaste"
+        ],
+        "source_line": "Source: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: 1lenore (CC BY 2.0) via Openverse."
+      },
+      "sources": [
+        {
+          "label": "Forq demo week: Shop screen",
+          "url": "https://food-shopping-os.vercel.app/demo"
+        },
+        {
+          "label": "Spice cupboard photo: 1lenore, CC BY 2.0",
+          "url": "https://www.flickr.com/photos/80522246@N00/4600799366"
+        }
+      ],
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "slot_timezone": "Europe/London"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "description": "Results schema for the metrics loop. One row per posted post; a post counts as posted only with a live_url. Every number is what the platform or Buffer reports — never estimated.",
+  "fields": {
+    "post_id": { "type": "string", "required": true, "description": "id from data/posts.json" },
+    "platform": { "type": "string", "enum": ["instagram", "tiktok"], "required": true },
+    "posted_at": { "type": "iso-datetime", "required": true },
+    "live_url": { "type": "url", "required": true, "description": "the public post URL; without it the post is not counted as posted" },
+    "source": { "type": "string", "enum": ["manual", "buffer", "instagram_insights", "tiktok_business"], "required": true, "description": "where the numbers were read" },
+    "views": { "type": "integer", "required": true },
+    "likes": { "type": "integer", "required": false },
+    "comments": { "type": "integer", "required": false },
+    "shares": { "type": "integer", "required": false },
+    "saves": { "type": "integer", "required": false, "description": "Instagram saves; TikTok Business account saves" },
+    "watch_time_seconds": { "type": "number", "required": false, "description": "total watch time across views (TikTok Business account / Instagram insights)" },
+    "duration_seconds": { "type": "number", "required": false, "description": "seconds a full view of the slideshow lasts; watch_time_seconds / (views × duration_seconds) = completion" },
+    "new_followers": { "type": "integer", "required": false, "description": "followers gained from this post (Business / Insights accounts only)" },
+    "fetched_at": { "type": "iso-datetime", "required": true }
+  },
+  "derived": {
+    "save_rate": "saves / views × 100",
+    "completion": "watch_time_seconds / (views × duration_seconds)",
+    "share_rate": "shares / views × 100",
+    "follow_rate": "new_followers / views × 100",
+    "outlier_multiple": "views / account median views"
+  },
+  "thresholds": {
+    "keep": "save_rate ≥ niche median (4.0% from the Scout corpus) or completion ≥ 50%",
+    "kill": "a format with 3+ posts and median save_rate < 1.0% or completion < 25% or median views < 0.5× the account median",
+    "replicate": "any post at 10× the account median gets a same-skeleton follow-up within 24 hours"
+  },
+  "missing_data": {
+    "buffer": "Buffer analytics can supply views, likes, comments, shares, saves for connected channels; a BUFFER_API_TOKEN is needed and none is configured in this environment.",
+    "tiktok": "watch time and new followers need a TikTok Business account.",
+    "instagram": "saves and watch time need an Instagram professional account's Insights.",
+    "now": "No post has been published, so data/metrics.json is empty by design."
+  }
+}

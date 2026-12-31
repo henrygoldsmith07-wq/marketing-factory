@@ -1,0 +1,261 @@
+{
+  "generated_at": "2026-12-31T15:57:32.169Z",
+  "app": "forq",
+  "gate": "waiting_for_henry",
+  "note": "Every post below stops at Waiting for you. Nothing posts without Henry's explicit yes for that post id.",
+  "channels": [
+    {
+      "platform": "tiktok",
+      "handle": null,
+      "status": "not_connected",
+      "via": "Buffer (planned, needs Henry's approval)"
+    },
+    {
+      "platform": "instagram",
+      "handle": null,
+      "status": "not_connected",
+      "via": "Buffer (planned, needs Henry's approval)"
+    }
+  ],
+  "buffer_limits": {
+    "max_scheduled_per_channel": 10,
+    "tiktok_photos_max": 10,
+    "tiktok_photo_size": "1080×1920, under 20 MB",
+    "music_library": false,
+    "note": "Buffer TikTok photo posts are web-app only; no music library; no alt text."
+  },
+  "approvals": [],
+  "waiting": [
+    {
+      "post_id": "forq-001",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-29T12:30:00.000Z",
+      "due_at_london": "Tue 29 Dec · 12:30",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone who plans meals and still shops blind.\nA meal plan without a shopping list is just a wish list. Forq turns this week's 7 dinners into one 23-item list, with the pantry already subtracted. Free, no account.\nWhat's the one thing you always buy twice?\nSend this to the friend who plans the week and still shops blind.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photos: Leanna Myers, Sumit Bhatia, Paul Torres on Unsplash.\n#mealplan #mealprep #foodwaste",
+      "hashtags": [
+        "#mealplan",
+        "#mealprep",
+        "#foodwaste"
+      ],
+      "assets": [
+        "site/media/posts/forq-001/slide-01.jpg",
+        "site/media/posts/forq-001/slide-02.jpg",
+        "site/media/posts/forq-001/slide-03.jpg",
+        "site/media/posts/forq-001/slide-04.jpg",
+        "site/media/posts/forq-001/slide-05.jpg",
+        "site/media/posts/forq-001/slide-06.jpg"
+      ],
+      "slides": 6,
+      "format": "slideshow",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    },
+    {
+      "post_id": "forq-002",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-29T18:00:00.000Z",
+      "due_at_london": "Tue 29 Dec · 18:00",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone who buys a second jar of cumin every month.\nYou are probably about to buy something you already own. Forq checked this week's list: 23 items, 4 to check against your pantry first, 6 that can wait for a top-up. Free, no account.\nWhat is hiding in your pantry right now?\nSend this to the friend who buys a second jar of cumin.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photos: jules:stonesoup (CC BY 2.0) via Openverse, Ella Olsson on Unsplash.\n#pantrycooking #mealplan #foodwaste",
+      "hashtags": [
+        "#pantrycooking",
+        "#mealplan",
+        "#foodwaste"
+      ],
+      "assets": [
+        "site/media/posts/forq-002/slide-01.jpg",
+        "site/media/posts/forq-002/slide-02.jpg",
+        "site/media/posts/forq-002/slide-03.jpg",
+        "site/media/posts/forq-002/slide-04.jpg",
+        "site/media/posts/forq-002/slide-05.jpg",
+        "site/media/posts/forq-002/slide-06.jpg"
+      ],
+      "slides": 6,
+      "format": "slideshow",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    },
+    {
+      "post_id": "forq-003",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-30T09:00:00.000Z",
+      "due_at_london": "Wed 30 Dec · 09:00",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone whose cupboard has three half-used bags of rice.\nThe cheapest grocery item is the one you already own. Forq flags 4 items on this week's list to check against your pantry before you buy them twice. Free, no account.\nWhat is the oldest thing in your cupboard?\nSend this to the friend with three half-used bags of rice.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: 1lenore (CC BY 2.0) via Openverse.\n#pantrycooking #groceryshopping #foodwaste",
+      "hashtags": [
+        "#pantrycooking",
+        "#groceryshopping",
+        "#foodwaste"
+      ],
+      "assets": [
+        "site/media/posts/forq-003/slide-01.jpg",
+        "site/media/posts/forq-003/slide-02.jpg",
+        "site/media/posts/forq-003/slide-03.jpg"
+      ],
+      "slides": 3,
+      "format": "reaction",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    },
+    {
+      "post_id": "forq-004",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-30T12:30:00.000Z",
+      "due_at_london": "Wed 30 Dec · 12:30",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone trying to eat well on a budget this week.\nA week of dinners costs less than a takeaway if you plan it. Forq's demo week: 7 dinners planned for about £27.30, from £1.10 a person. Free, no account.\nWhat is your weekly food shop total?\nSend this to the friend trying to eat well on a budget.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: Paul Torres on Unsplash.\n#budgetmeals #mealplan #mealprep",
+      "hashtags": [
+        "#budgetmeals",
+        "#mealplan",
+        "#mealprep"
+      ],
+      "assets": [
+        "site/media/posts/forq-004/slide-01.jpg",
+        "site/media/posts/forq-004/slide-02.jpg",
+        "site/media/posts/forq-004/slide-03.jpg",
+        "site/media/posts/forq-004/slide-04.jpg",
+        "site/media/posts/forq-004/slide-05.jpg"
+      ],
+      "slides": 5,
+      "format": "before_after",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    },
+    {
+      "post_id": "forq-005",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-30T18:00:00.000Z",
+      "due_at_london": "Wed 30 Dec · 18:00",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone who buys cumin every single shop.\nYour spice rack is not a shopping list. Forq checks what is already in your kitchen before it writes the list. Free, no account.\nHow many jars of cumin do you own?\nSend this to the friend who buys cumin every single shop.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: François Nguyen, Cumin powder (CC BY 2.0) via Wikimedia Commons.\n#pantry #foodwaste #mealplan",
+      "hashtags": [
+        "#pantry",
+        "#foodwaste",
+        "#mealplan"
+      ],
+      "assets": [
+        "site/media/posts/forq-005/slide-01.jpg"
+      ],
+      "slides": 1,
+      "format": "meme",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    },
+    {
+      "post_id": "forq-006",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-31T09:00:00.000Z",
+      "due_at_london": "Thu 31 Dec · 09:00",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone who writes the shopping list before opening the cupboard.\nMost shopping lists are written before checking what you already have. Forq flags 4 items on this week's 23-item list to check against your pantry first. Free, no account.\nDo you check the cupboard before writing the list?\nSend this to the friend who writes the list first.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: MStewartPhotography (CC BY 2.0) via Openverse.\n#shoppinglist #pantry #foodwaste",
+      "hashtags": [
+        "#shoppinglist",
+        "#pantry",
+        "#foodwaste"
+      ],
+      "assets": [
+        "site/media/posts/forq-006/slide-01.jpg",
+        "site/media/posts/forq-006/slide-02.jpg",
+        "site/media/posts/forq-006/slide-03.jpg",
+        "site/media/posts/forq-006/slide-04.jpg",
+        "site/media/posts/forq-006/slide-05.jpg"
+      ],
+      "slides": 5,
+      "format": "before_after",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    },
+    {
+      "post_id": "forq-016",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-31T12:30:00.000Z",
+      "due_at_london": "Thu 31 Dec · 12:30",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone planning 2027 on their phone.\nThe best apps are free and need no account. Nine apps from our own shelf, each with one job: train, revise, write, track, plan meals, pass your test, debate, find work experience and keep a calendar. All live now.\nWhich app are you trying first in 2027?\nSend this to the friend who starts every year with a fresh home screen.\nSources: our own live apps, checked 29 Dec 2026 (all .vercel.app) — icons and screens from the apps themselves.\n#apps #2027 #productivity",
+      "hashtags": [
+        "#apps",
+        "#2027",
+        "#productivity"
+      ],
+      "assets": [
+        "site/media/posts/forq-016/slide-01.jpg",
+        "site/media/posts/forq-016/slide-02.jpg",
+        "site/media/posts/forq-016/slide-03.jpg",
+        "site/media/posts/forq-016/slide-04.jpg",
+        "site/media/posts/forq-016/slide-05.jpg",
+        "site/media/posts/forq-016/slide-06.jpg",
+        "site/media/posts/forq-016/slide-07.jpg",
+        "site/media/posts/forq-016/slide-08.jpg",
+        "site/media/posts/forq-016/slide-09.jpg",
+        "site/media/posts/forq-016/slide-10.jpg"
+      ],
+      "slides": 10,
+      "format": "listicle",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    },
+    {
+      "post_id": "forq-017",
+      "app": "forq",
+      "channels": [
+        "instagram",
+        "tiktok"
+      ],
+      "due_at": "2026-12-31T18:00:00.000Z",
+      "due_at_london": "Thu 31 Dec · 18:00",
+      "timezone": "Europe/London",
+      "is_ai_generated": true,
+      "caption": "For anyone who writes the shopping list from memory.\nTen years of cooking still ends in the same list every week. Forq turns this week's dinners into one list, with 4 items already at home subtracted before you shop. Free, no account.\nWhat's the one thing you always forget to put on the list?\nSend this to the friend who shops without a list.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: 1lenore (CC BY 2.0) via Openverse.\n#mealplan #pantrycooking #foodwaste",
+      "hashtags": [
+        "#mealplan",
+        "#pantrycooking",
+        "#foodwaste"
+      ],
+      "assets": [
+        "site/media/posts/forq-017/slide-01.jpg",
+        "site/media/posts/forq-017/slide-02.jpg",
+        "site/media/posts/forq-017/slide-03.jpg"
+      ],
+      "slides": 3,
+      "format": "reaction",
+      "status": "waiting_for_henry",
+      "note": "Do not post until Henry approves this post id in data/approvals.json."
+    }
+  ]
+}

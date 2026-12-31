@@ -1,0 +1,56 @@
+{
+  "post_id": "forq-005",
+  "generated_at": "2026-12-31T15:53:35.842Z",
+  "slides": [
+    {
+      "n": 1,
+      "type": "meme",
+      "file": "media/posts/forq-005/slide-01.jpg",
+      "headline": "3 jars of cumin, 0 needed",
+      "sub": "",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "headline",
+            "text": "3 jars of cumin, 0 needed",
+            "x": 58,
+            "y": 150,
+            "w": 964,
+            "h": 94,
+            "fontSize": 92,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "me, in the shop: one more jar",
+            "x": 58,
+            "y": 1552,
+            "w": 964,
+            "h": 82,
+            "fontSize": 80,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 942,
+            "y": 1726,
+            "w": 66,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          }
+        ]
+      }
+    }
+  ]
+}

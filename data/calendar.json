@@ -1,0 +1,196 @@
+{
+  "app": "forq",
+  "timezone": "Europe/London",
+  "generated_at": "2026-12-29T09:50:00.000Z",
+  "grid": [
+    "09:00",
+    "12:30",
+    "18:00"
+  ],
+  "days": [
+    {
+      "date": "2026-12-29",
+      "slots": [
+        {
+          "time": "09:00",
+          "iso": "2026-12-29T09:00:00.000Z",
+          "label": "Tue 29 Dec · 09:00",
+          "status": "passed",
+          "post_id": null
+        },
+        {
+          "time": "12:30",
+          "iso": "2026-12-29T12:30:00.000Z",
+          "label": "Tue 29 Dec · 12:30",
+          "status": "waiting",
+          "post_id": "forq-001"
+        },
+        {
+          "time": "18:00",
+          "iso": "2026-12-29T18:00:00.000Z",
+          "label": "Tue 29 Dec · 18:00",
+          "status": "waiting",
+          "post_id": "forq-002"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "slots": [
+        {
+          "time": "09:00",
+          "iso": "2026-12-30T09:00:00.000Z",
+          "label": "Wed 30 Dec · 09:00",
+          "status": "waiting",
+          "post_id": "forq-003"
+        },
+        {
+          "time": "12:30",
+          "iso": "2026-12-30T12:30:00.000Z",
+          "label": "Wed 30 Dec · 12:30",
+          "status": "waiting",
+          "post_id": "forq-004"
+        },
+        {
+          "time": "18:00",
+          "iso": "2026-12-30T18:00:00.000Z",
+          "label": "Wed 30 Dec · 18:00",
+          "status": "waiting",
+          "post_id": "forq-005"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "slots": [
+        {
+          "time": "09:00",
+          "iso": "2026-12-31T09:00:00.000Z",
+          "label": "Thu 31 Dec · 09:00",
+          "status": "waiting",
+          "post_id": "forq-006"
+        },
+        {
+          "time": "12:30",
+          "iso": "2026-12-31T12:30:00.000Z",
+          "label": "Thu 31 Dec · 12:30",
+          "status": "waiting",
+          "post_id": "forq-016"
+        },
+        {
+          "time": "18:00",
+          "iso": "2026-12-31T18:00:00.000Z",
+          "label": "Thu 31 Dec · 18:00",
+          "status": "waiting",
+          "post_id": "forq-017"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "slots": [
+        {
+          "time": "09:00",
+          "iso": "2027-01-01T09:00:00.000Z",
+          "label": "Fri 1 Jan · 09:00",
+          "status": "open",
+          "post_id": null
+        },
+        {
+          "time": "12:30",
+          "iso": "2027-01-01T12:30:00.000Z",
+          "label": "Fri 1 Jan · 12:30",
+          "status": "open",
+          "post_id": null
+        },
+        {
+          "time": "18:00",
+          "iso": "2027-01-01T18:00:00.000Z",
+          "label": "Fri 1 Jan · 18:00",
+          "status": "open",
+          "post_id": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "slots": [
+        {
+          "time": "09:00",
+          "iso": "2027-01-02T09:00:00.000Z",
+          "label": "Sat 2 Jan · 09:00",
+          "status": "open",
+          "post_id": null
+        },
+        {
+          "time": "12:30",
+          "iso": "2027-01-02T12:30:00.000Z",
+          "label": "Sat 2 Jan · 12:30",
+          "status": "open",
+          "post_id": null
+        },
+        {
+          "time": "18:00",
+          "iso": "2027-01-02T18:00:00.000Z",
+          "label": "Sat 2 Jan · 18:00",
+          "status": "open",
+          "post_id": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "slots": [
+        {
+          "time": "09:00",
+          "iso": "2027-01-03T09:00:00.000Z",
+          "label": "Sun 3 Jan · 09:00",
+          "status": "open",
+          "post_id": null
+        },
+        {
+          "time": "12:30",
+          "iso": "2027-01-03T12:30:00.000Z",
+          "label": "Sun 3 Jan · 12:30",
+          "status": "open",
+          "post_id": null
+        },
+        {
+          "time": "18:00",
+          "iso": "2027-01-03T18:00:00.000Z",
+          "label": "Sun 3 Jan · 18:00",
+          "status": "open",
+          "post_id": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "slots": [
+        {
+          "time": "09:00",
+          "iso": "2027-01-04T09:00:00.000Z",
+          "label": "Mon 4 Jan · 09:00",
+          "status": "open",
+          "post_id": null
+        },
+        {
+          "time": "12:30",
+          "iso": "2027-01-04T12:30:00.000Z",
+          "label": "Mon 4 Jan · 12:30",
+          "status": "open",
+          "post_id": null
+        },
+        {
+          "time": "18:00",
+          "iso": "2027-01-04T18:00:00.000Z",
+          "label": "Mon 4 Jan · 18:00",
+          "status": "open",
+          "post_id": null
+        }
+      ]
+    }
+  ],
+  "filled": 8,
+  "open": 12
+}

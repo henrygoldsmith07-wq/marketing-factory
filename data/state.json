@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-31T15:57:41.573Z",
+  "posts": 17,
+  "by_status": {
+    "waiting": 8,
+    "making": 3,
+    "writing": 3,
+    "found": 3
+  },
+  "waiting": 8,
+  "posted": 0,
+  "slides_built": 48,
+  "checks_passed": 8,
+  "rules": 26,
+  "measured_rules": 0
+}

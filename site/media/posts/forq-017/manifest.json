@@ -1,0 +1,203 @@
+{
+  "post_id": "forq-017",
+  "generated_at": "2026-12-31T15:54:00.358Z",
+  "slides": [
+    {
+      "n": 1,
+      "type": "reaction",
+      "file": "media/posts/forq-017/slide-01.jpg",
+      "headline": "23 items, 4 you already own",
+      "sub": "",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "23 items, 4 you already own",
+            "x": 72,
+            "y": 1318,
+            "w": 868,
+            "h": 182,
+            "fontSize": 92,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 140
+          },
+          {
+            "role": "sub",
+            "text": "your list writes itself",
+            "x": 72,
+            "y": 1569,
+            "w": 858,
+            "h": 51,
+            "fontSize": 40,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "type": "text_card",
+      "file": "media/posts/forq-017/slide-02.jpg",
+      "headline": "4 items you already own",
+      "sub": "The pantry is subtracted first.",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "4",
+            "x": 72,
+            "y": 430,
+            "w": 936,
+            "h": 378,
+            "fontSize": 420,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "items you already own",
+            "x": 72,
+            "y": 880,
+            "w": 912,
+            "h": 88,
+            "fontSize": 86,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "The pantry is subtracted first.",
+            "x": 72,
+            "y": 1160,
+            "w": 888,
+            "h": 55,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 75,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "type": "end",
+      "file": "media/posts/forq-017/slide-03.jpg",
+      "headline": "Save this for your next shop.",
+      "sub": "Forq · free meal planner, no account",
+      "metrics": {
+        "bg": "#17150f",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "headline",
+            "text": "Save this for your next shop.",
+            "x": 72,
+            "y": 710,
+            "w": 898,
+            "h": 236,
+            "fontSize": 118,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Forq · free meal planner, no account",
+            "x": 72,
+            "y": 1120,
+            "w": 888,
+            "h": 52,
+            "fontSize": 40,
+            "fg": "#cfc8b8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "foot",
+            "text": "Sources in the caption · full list linked in bio",
+            "x": 72,
+            "y": 1330,
+            "w": 898,
+            "h": 38,
+            "fontSize": 30,
+            "fg": "#cfc8b8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1701,
+            "w": 80,
+            "h": 69,
+            "fontSize": 46,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "food-shopping-os.vercel.app",
+            "x": 246,
+            "y": 1726,
+            "w": 368,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#9a9384",
+            "bg": "#17150f",
+            "rightSafe": null
+          }
+        ]
+      }
+    }
+  ]
+}

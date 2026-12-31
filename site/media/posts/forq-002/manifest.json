@@ -1,0 +1,423 @@
+{
+  "post_id": "forq-002",
+  "generated_at": "2026-12-31T15:53:23.295Z",
+  "slides": [
+    {
+      "n": 1,
+      "type": "cover",
+      "file": "media/posts/forq-002/slide-01.jpg",
+      "headline": "4 items you already own",
+      "sub": "",
+      "metrics": {
+        "bg": "#0d0c0a",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "4 items you already own",
+            "x": 72,
+            "y": 216,
+            "w": 890,
+            "h": 275,
+            "fontSize": 142,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "For anyone who buys a second jar of cumin",
+            "x": 72,
+            "y": 1588,
+            "w": 858,
+            "h": 46,
+            "fontSize": 36,
+            "fg": "#ffffff",
+            "bg": "#0d0c0a",
+            "rightSafe": 150
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "type": "text_card",
+      "file": "media/posts/forq-002/slide-02.jpg",
+      "headline": "23 items on the shopping list",
+      "sub": "Forq checks the pantry first.",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "23",
+            "x": 72,
+            "y": 430,
+            "w": 936,
+            "h": 378,
+            "fontSize": 420,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "items on the shopping list",
+            "x": 72,
+            "y": 880,
+            "w": 912,
+            "h": 88,
+            "fontSize": 86,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Forq checks the pantry first.",
+            "x": 72,
+            "y": 1160,
+            "w": 888,
+            "h": 55,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 75,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "type": "text_card",
+      "file": "media/posts/forq-002/slide-03.jpg",
+      "headline": "4 to check before you buy",
+      "sub": "They may already be at home.",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "4",
+            "x": 72,
+            "y": 430,
+            "w": 936,
+            "h": 378,
+            "fontSize": 420,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "to check before you buy",
+            "x": 72,
+            "y": 880,
+            "w": 912,
+            "h": 88,
+            "fontSize": 86,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "They may already be at home.",
+            "x": 72,
+            "y": 1160,
+            "w": 888,
+            "h": 55,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 75,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#f7f3e8",
+            "bg": "#1d5c43",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "type": "app",
+      "file": "media/posts/forq-002/slide-04.jpg",
+      "headline": "Pantry already subtracted",
+      "sub": "Check pantry before buying · 4 items",
+      "metrics": {
+        "bg": "#f1ebdd",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#6b6355",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "Pantry already subtracted",
+            "x": 72,
+            "y": 196,
+            "w": 912,
+            "h": 216,
+            "fontSize": 108,
+            "fg": "#17150f",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Check pantry before buying · 4 items",
+            "x": 72,
+            "y": 330,
+            "w": 898,
+            "h": 49,
+            "fontSize": 38,
+            "fg": "#5a5346",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 73,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#17150f",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "food-shopping-os.vercel.app",
+            "x": 246,
+            "y": 1724,
+            "w": 368,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#7a7264",
+            "bg": "#f1ebdd",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "type": "text_card",
+      "file": "media/posts/forq-002/slide-05.jpg",
+      "headline": "6 can wait for a top-up",
+      "sub": "Not needed until later in the week.",
+      "metrics": {
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "kicker",
+            "text": "FORQ · DEMO WEEK",
+            "x": 72,
+            "y": 150,
+            "w": 362,
+            "h": 36,
+            "fontSize": 30,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "6",
+            "x": 72,
+            "y": 430,
+            "w": 936,
+            "h": 378,
+            "fontSize": 420,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "headline",
+            "text": "can wait for a top-up",
+            "x": 72,
+            "y": 880,
+            "w": 912,
+            "h": 88,
+            "fontSize": 86,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Not needed until later in the week.",
+            "x": 72,
+            "y": 1160,
+            "w": 888,
+            "h": 55,
+            "fontSize": 42,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1707,
+            "w": 75,
+            "h": 63,
+            "fontSize": 42,
+            "fg": "#17150f",
+            "bg": "#efe5d2",
+            "rightSafe": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "type": "end",
+      "file": "media/posts/forq-002/slide-06.jpg",
+      "headline": "Save this for your next shop.",
+      "sub": "Forq · free meal planner, no account",
+      "metrics": {
+        "bg": "#17150f",
+        "overflowX": false,
+        "overflowY": false,
+        "texts": [
+          {
+            "role": "headline",
+            "text": "Save this for your next shop.",
+            "x": 72,
+            "y": 710,
+            "w": 898,
+            "h": 236,
+            "fontSize": 118,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "sub",
+            "text": "Forq · free meal planner, no account",
+            "x": 72,
+            "y": 1120,
+            "w": 888,
+            "h": 52,
+            "fontSize": 40,
+            "fg": "#cfc8b8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "foot",
+            "text": "Sources in the caption · full list linked in bio",
+            "x": 72,
+            "y": 1330,
+            "w": 898,
+            "h": 38,
+            "fontSize": 30,
+            "fg": "#cfc8b8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "Forq",
+            "x": 72,
+            "y": 1701,
+            "w": 80,
+            "h": 69,
+            "fontSize": 46,
+            "fg": "#f7f3e8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "brand",
+            "text": "food-shopping-os.vercel.app",
+            "x": 246,
+            "y": 1726,
+            "w": 368,
+            "h": 34,
+            "fontSize": 28,
+            "fg": "#9a9384",
+            "bg": "#17150f",
+            "rightSafe": null
+          }
+        ]
+      }
+    }
+  ]
+}
