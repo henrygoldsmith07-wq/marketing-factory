@@ -541,6 +541,18 @@
               "rightSafe": null
             },
             {
+              "role": "foot",
+              "text": "Sources in the caption · full list linked in bio",
+              "x": 72,
+              "y": 1330,
+              "w": 898,
+              "h": 38,
+              "fontSize": 30,
+              "fg": "#cfc8b8",
+              "bg": "#17150f",
+              "rightSafe": null
+            },
+            {
               "role": "brand",
               "text": "Forq",
               "x": 72,
@@ -663,7 +675,7 @@
       ],
       "text": "For anyone who plans meals and still shops blind.\nA meal plan without a shopping list is just a wish list. Forq turns this week's 7 dinners into one 23-item list, with the pantry already subtracted. Free, no account.\nWhat's the one thing you always buy twice?\nSend this to the friend who plans the week and still shops blind.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photos: Leanna Myers, Sumit Bhatia, Paul Torres on Unsplash.\n#mealplan #mealprep #foodwaste",
       "chars": 484,
-      "built_at": "2026-12-31T06:14:35.067Z"
+      "built_at": "2026-12-31T15:57:16.664Z"
     },
     "metrics": null,
     "live_url": null,
@@ -685,25 +697,25 @@
         "detail": "skeleton: @_heyitsphiaaa · Story in photos · 240x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.449Z",
+        "at": "2026-12-31T15:52:51.314Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #2 (numbered)",
         "detail": "7 dinners. One shopping list."
       },
       {
-        "at": "2026-12-31T06:11:06.237Z",
+        "at": "2026-12-31T15:53:17.146Z",
         "role": "Slides",
         "action": "rendered 6 of 6 slides",
         "detail": "cover · list_item · list_item · app · text_card · end"
       },
       {
-        "at": "2026-12-31T06:12:58.833Z",
+        "at": "2026-12-31T15:55:19.961Z",
         "role": "Checker",
         "action": "passed 12 checks",
         "detail": "12 checks"
       },
       {
-        "at": "2026-12-31T06:14:35.200Z",
+        "at": "2026-12-31T15:57:16.668Z",
         "role": "Captions",
         "action": "caption written · 3 hashtags",
         "detail": "484 chars · \"For anyone who plans meals and still shops blind.\""
@@ -1300,6 +1312,18 @@
               "rightSafe": null
             },
             {
+              "role": "foot",
+              "text": "Sources in the caption · full list linked in bio",
+              "x": 72,
+              "y": 1330,
+              "w": 898,
+              "h": 38,
+              "fontSize": 30,
+              "fg": "#cfc8b8",
+              "bg": "#17150f",
+              "rightSafe": null
+            },
+            {
               "role": "brand",
               "text": "Forq",
               "x": 72,
@@ -1422,7 +1446,7 @@
       ],
       "text": "For anyone who buys a second jar of cumin every month.\nYou are probably about to buy something you already own. Forq checked this week's list: 23 items, 4 to check against your pantry first, 6 that can wait for a top-up. Free, no account.\nWhat is hiding in your pantry right now?\nSend this to the friend who buys a second jar of cumin.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photos: jules:stonesoup (CC BY 2.0) via Openverse, Ella Olsson on Unsplash.\n#pantrycooking #mealplan #foodwaste",
       "chars": 514,
-      "built_at": "2026-12-31T06:14:35.200Z"
+      "built_at": "2026-12-31T15:57:16.668Z"
     },
     "metrics": null,
     "live_url": null,
@@ -1444,25 +1468,25 @@
         "detail": "skeleton: @nourishwithrosa · One item per slide · 60x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.452Z",
+        "at": "2026-12-31T15:52:51.319Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #5 (number)",
         "detail": "4 items you already own"
       },
       {
-        "at": "2026-12-31T06:11:13.095Z",
+        "at": "2026-12-31T15:53:23.295Z",
         "role": "Slides",
         "action": "rendered 6 of 6 slides",
         "detail": "cover · text_card · text_card · app · text_card · end"
       },
       {
-        "at": "2026-12-31T06:12:58.848Z",
+        "at": "2026-12-31T15:55:19.982Z",
         "role": "Checker",
         "action": "passed 12 checks",
         "detail": "12 checks"
       },
       {
-        "at": "2026-12-31T06:14:35.200Z",
+        "at": "2026-12-31T15:57:16.668Z",
         "role": "Captions",
         "action": "caption written · 3 hashtags",
         "detail": "514 chars · \"For anyone who buys a second jar of cumin every month.\""
@@ -1817,6 +1841,18 @@
               "rightSafe": null
             },
             {
+              "role": "foot",
+              "text": "Sources in the caption · full list linked in bio",
+              "x": 72,
+              "y": 1330,
+              "w": 898,
+              "h": 38,
+              "fontSize": 30,
+              "fg": "#cfc8b8",
+              "bg": "#17150f",
+              "rightSafe": null
+            },
+            {
               "role": "brand",
               "text": "Forq",
               "x": 72,
@@ -1939,7 +1975,7 @@
       ],
       "text": "For anyone whose cupboard has three half-used bags of rice.\nThe cheapest grocery item is the one you already own. Forq flags 4 items on this week's list to check against your pantry before you buy them twice. Free, no account.\nWhat is the oldest thing in your cupboard?\nSend this to the friend with three half-used bags of rice.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: 1lenore (CC BY 2.0) via Openverse.\n#pantrycooking #groceryshopping #foodwaste",
       "chars": 480,
-      "built_at": "2026-12-31T06:14:35.200Z"
+      "built_at": "2026-12-31T15:57:16.668Z"
     },
     "metrics": null,
     "live_url": null,
@@ -1961,25 +1997,25 @@
         "detail": "skeleton: @dafinafitness · One item per slide · 35x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.452Z",
+        "at": "2026-12-31T15:52:51.319Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #5 (number)",
         "detail": "4 items you were about to buy twice"
       },
       {
-        "at": "2026-12-31T06:11:15.451Z",
+        "at": "2026-12-31T15:53:27.860Z",
         "role": "Slides",
         "action": "rendered 3 of 3 slides",
         "detail": "reaction · text_card · end"
       },
       {
-        "at": "2026-12-31T06:12:58.858Z",
+        "at": "2026-12-31T15:55:20.527Z",
         "role": "Checker",
         "action": "passed 12 checks",
         "detail": "12 checks"
       },
       {
-        "at": "2026-12-31T06:14:35.200Z",
+        "at": "2026-12-31T15:57:16.668Z",
         "role": "Captions",
         "action": "caption written · 3 hashtags",
         "detail": "480 chars · \"For anyone whose cupboard has three half-used bags of rice.\""
@@ -2483,6 +2519,18 @@
               "rightSafe": null
             },
             {
+              "role": "foot",
+              "text": "Sources in the caption · full list linked in bio",
+              "x": 72,
+              "y": 1330,
+              "w": 898,
+              "h": 38,
+              "fontSize": 30,
+              "fg": "#cfc8b8",
+              "bg": "#17150f",
+              "rightSafe": null
+            },
+            {
               "role": "brand",
               "text": "Forq",
               "x": 72,
@@ -2605,7 +2653,7 @@
       ],
       "text": "For anyone trying to eat well on a budget this week.\nA week of dinners costs less than a takeaway if you plan it. Forq's demo week: 7 dinners planned for about £27.30, from £1.10 a person. Free, no account.\nWhat is your weekly food shop total?\nSend this to the friend trying to eat well on a budget.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: Paul Torres on Unsplash.\n#budgetmeals #mealplan #mealprep",
       "chars": 431,
-      "built_at": "2026-12-31T06:14:35.200Z"
+      "built_at": "2026-12-31T15:57:16.668Z"
     },
     "metrics": null,
     "live_url": null,
@@ -2627,25 +2675,25 @@
         "detail": "skeleton: @jalalsamfit · One item per slide · 18x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.452Z",
+        "at": "2026-12-31T15:52:51.319Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #2 (numbered)",
         "detail": "7 dinners for about £27.30"
       },
       {
-        "at": "2026-12-31T06:11:21.446Z",
+        "at": "2026-12-31T15:53:34.551Z",
         "role": "Slides",
         "action": "rendered 5 of 5 slides",
         "detail": "cover · before_after · app · text_card · end"
       },
       {
-        "at": "2026-12-31T06:12:58.865Z",
+        "at": "2026-12-31T15:55:20.535Z",
         "role": "Checker",
         "action": "passed 12 checks",
         "detail": "12 checks"
       },
       {
-        "at": "2026-12-31T06:14:35.200Z",
+        "at": "2026-12-31T15:57:16.668Z",
         "role": "Captions",
         "action": "caption written · 3 hashtags",
         "detail": "431 chars · \"For anyone trying to eat well on a budget this week.\""
@@ -2973,7 +3021,7 @@
       ],
       "text": "For anyone who buys cumin every single shop.\nYour spice rack is not a shopping list. Forq checks what is already in your kitchen before it writes the list. Free, no account.\nHow many jars of cumin do you own?\nSend this to the friend who buys cumin every single shop.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: François Nguyen, Cumin powder (CC BY 2.0) via Wikimedia Commons.\n#pantry #foodwaste #mealplan",
       "chars": 434,
-      "built_at": "2026-12-31T06:14:35.200Z"
+      "built_at": "2026-12-31T15:57:16.668Z"
     },
     "metrics": null,
     "live_url": null,
@@ -2995,25 +3043,25 @@
         "detail": "skeleton: @nourishwithrosa · One item per slide · 60x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.453Z",
+        "at": "2026-12-31T15:52:51.320Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #2 (numbered)",
         "detail": "3 jars of cumin, 0 needed"
       },
       {
-        "at": "2026-12-31T06:11:22.448Z",
+        "at": "2026-12-31T15:53:35.842Z",
         "role": "Slides",
         "action": "rendered 1 of 1 slides",
         "detail": "meme"
       },
       {
-        "at": "2026-12-31T06:12:58.867Z",
+        "at": "2026-12-31T15:55:20.537Z",
         "role": "Checker",
         "action": "passed 12 checks",
         "detail": "12 checks"
       },
       {
-        "at": "2026-12-31T06:14:35.200Z",
+        "at": "2026-12-31T15:57:16.668Z",
         "role": "Captions",
         "action": "caption written · 3 hashtags",
         "detail": "434 chars · \"For anyone who buys cumin every single shop.\""
@@ -3517,6 +3565,18 @@
               "rightSafe": null
             },
             {
+              "role": "foot",
+              "text": "Sources in the caption · full list linked in bio",
+              "x": 72,
+              "y": 1330,
+              "w": 898,
+              "h": 38,
+              "fontSize": 30,
+              "fg": "#cfc8b8",
+              "bg": "#17150f",
+              "rightSafe": null
+            },
+            {
               "role": "brand",
               "text": "Forq",
               "x": 72,
@@ -3639,7 +3699,7 @@
       ],
       "text": "For anyone who writes the shopping list before opening the cupboard.\nMost shopping lists are written before checking what you already have. Forq flags 4 items on this week's 23-item list to check against your pantry first. Free, no account.\nDo you check the cupboard before writing the list?\nSend this to the friend who writes the list first.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: MStewartPhotography (CC BY 2.0) via Openverse.\n#shoppinglist #pantry #foodwaste",
       "chars": 496,
-      "built_at": "2026-12-31T06:14:35.200Z"
+      "built_at": "2026-12-31T15:57:16.668Z"
     },
     "metrics": null,
     "live_url": null,
@@ -3661,49 +3721,49 @@
         "detail": "skeleton: @kaitlindelro · One item per slide · 60x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.453Z",
+        "at": "2026-12-31T15:52:51.320Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #5 (number)",
         "detail": "4 items to check before you buy"
       },
       {
-        "at": "2026-12-31T06:11:25.264Z",
+        "at": "2026-12-31T15:53:40.163Z",
         "role": "Slides",
         "action": "rendered 5 of 5 slides",
         "detail": "cover · before_after · app · text_card · end"
       },
       {
-        "at": "2026-12-31T06:13:04.959Z",
+        "at": "2026-12-31T15:55:31.389Z",
         "role": "Checker",
         "action": "sent it back",
         "detail": "no_typos: \"pantrey\" → pantry"
       },
       {
-        "at": "2026-12-31T06:13:04.966Z",
+        "at": "2026-12-31T15:55:31.395Z",
         "role": "Checker",
         "action": "auto-fix: typo \"pantrey\" → \"pantry\"",
         "detail": ""
       },
       {
-        "at": "2026-12-31T06:13:23.011Z",
+        "at": "2026-12-31T15:56:13.896Z",
         "role": "Slides",
         "action": "rendered 5 of 5 slides",
         "detail": "cover · before_after · app · text_card · end"
       },
       {
-        "at": "2026-12-31T06:14:30.136Z",
+        "at": "2026-12-31T15:57:12.373Z",
         "role": "Checker",
         "action": "re-checked: passed",
         "detail": ""
       },
       {
-        "at": "2026-12-31T06:14:30.136Z",
+        "at": "2026-12-31T15:57:12.373Z",
         "role": "Checker",
         "action": "passed 12 checks",
         "detail": "12 checks"
       },
       {
-        "at": "2026-12-31T06:14:35.200Z",
+        "at": "2026-12-31T15:57:16.668Z",
         "role": "Captions",
         "action": "caption written · 3 hashtags",
         "detail": "496 chars · \"For anyone who writes the shopping list before opening the cupboard.\""
@@ -4157,13 +4217,13 @@
         "detail": "skeleton: @emmaa.photos · Story in photos · 44x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.453Z",
+        "at": "2026-12-31T15:52:51.320Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #3 (pov)",
         "detail": "POV: 6pm and dinner is planned"
       },
       {
-        "at": "2026-12-31T06:11:28.707Z",
+        "at": "2026-12-31T15:53:42.951Z",
         "role": "Slides",
         "action": "rendered 4 of 6 slides",
         "detail": "cover · list_item · list_item · app"
@@ -4584,13 +4644,13 @@
         "detail": "skeleton: @miheirasmeals · Story in photos · 27x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.453Z",
+        "at": "2026-12-31T15:52:51.320Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #3 (pov)",
         "detail": "POV: dinner is 29% in your kitchen"
       },
       {
-        "at": "2026-12-31T06:11:31.243Z",
+        "at": "2026-12-31T15:53:44.323Z",
         "role": "Slides",
         "action": "rendered 3 of 5 slides",
         "detail": "cover · text_card · text_card"
@@ -4930,13 +4990,13 @@
         "detail": "skeleton: @simple.fuel · Infographic · 32x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.454Z",
+        "at": "2026-12-31T15:52:51.320Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #3 (pov)",
         "detail": "POV: 2009 recipes, still ordering out"
       },
       {
-        "at": "2026-12-31T06:11:34.385Z",
+        "at": "2026-12-31T15:53:46.857Z",
         "role": "Slides",
         "action": "rendered 2 of 4 slides",
         "detail": "reaction · text_card"
@@ -5101,7 +5161,7 @@
         "detail": "skeleton: @success.fitness · One item per slide · 25x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.454Z",
+        "at": "2026-12-31T15:52:51.320Z",
         "role": "Hooks",
         "action": "wrote 10 of 12 hooks",
         "detail": "The £25 week · 7 dinners. About £25. One list. · POV: your food shop is £25 · For anyone doing a £25 food shop · 7 dinners for about £25 · Before: £60 shop. After: £25 week. · Can a week of dinners cost £25? · £25 is enough for a week of dinners · Shop from a list for one week · me: £25 for the whole week"
@@ -5250,7 +5310,7 @@
         "detail": "skeleton: @kaitlindelro · One item per slide · 60x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.454Z",
+        "at": "2026-12-31T15:52:51.320Z",
         "role": "Hooks",
         "action": "wrote 8 of 12 hooks",
         "detail": "Three half-used bags of rice · 3 bags of rice. 1 shop skipped. · POV: the cupboard feeds you first · For anyone with three bags of rice · 3 bags of rice, 0 to buy · Before: buy rice. After: found three. · How many bags of rice do you own? · The cheapest item is the one you own"
@@ -5383,7 +5443,7 @@
         "detail": "skeleton: @pips_clips · Photo grid · 19x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.454Z",
+        "at": "2026-12-31T15:52:51.320Z",
         "role": "Hooks",
         "action": "wrote 6 of 12 hooks",
         "detail": "Shop the cupboard first · 3 checks before you shop · POV: the cupboard goes shopping first · For anyone who wants a smaller shop · 2 minutes in the kitchen, 20 saved · Before: shop. After: cupboard first."
@@ -6818,7 +6878,7 @@
       ],
       "text": "For anyone planning 2027 on their phone.\nThe best apps are free and need no account. Nine apps from our own shelf, each with one job: train, revise, write, track, plan meals, pass your test, debate, find work experience and keep a calendar. All live now.\nWhich app are you trying first in 2027?\nSend this to the friend who starts every year with a fresh home screen.\nSources: our own live apps, checked 29 Dec 2026 (all .vercel.app) — icons and screens from the apps themselves.\n#apps #2027 #productivity",
       "chars": 504,
-      "built_at": "2026-12-31T06:14:35.200Z"
+      "built_at": "2026-12-31T15:57:16.668Z"
     },
     "metrics": null,
     "live_url": null,
@@ -6872,25 +6932,25 @@
         "detail": "skeleton: GloryOfMind (skeleton) · Listicle carousel · —x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.454Z",
+        "at": "2026-12-31T15:52:51.321Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #3 (pov)",
         "detail": "POV: your phone gets useful in 2027"
       },
       {
-        "at": "2026-12-31T06:11:45.569Z",
+        "at": "2026-12-31T15:53:56.656Z",
         "role": "Slides",
         "action": "rendered 10 of 10 slides",
         "detail": "listicle_cover · listicle_app · listicle_app · listicle_app · listicle_app · listicle_app · listicle_app · listicle_app · listicle_app · listicle_app"
       },
       {
-        "at": "2026-12-31T06:12:59.196Z",
+        "at": "2026-12-31T15:55:20.747Z",
         "role": "Checker",
         "action": "passed 12 checks",
         "detail": "12 checks"
       },
       {
-        "at": "2026-12-31T06:14:35.200Z",
+        "at": "2026-12-31T15:57:16.668Z",
         "role": "Captions",
         "action": "caption written · 3 hashtags",
         "detail": "504 chars · \"For anyone planning 2027 on their phone.\""
@@ -7245,6 +7305,18 @@
               "rightSafe": null
             },
             {
+              "role": "foot",
+              "text": "Sources in the caption · full list linked in bio",
+              "x": 72,
+              "y": 1330,
+              "w": 898,
+              "h": 38,
+              "fontSize": 30,
+              "fg": "#cfc8b8",
+              "bg": "#17150f",
+              "rightSafe": null
+            },
+            {
               "role": "brand",
               "text": "Forq",
               "x": 72,
@@ -7367,7 +7439,7 @@
       ],
       "text": "For anyone who writes the shopping list from memory.\nTen years of cooking still ends in the same list every week. Forq turns this week's dinners into one list, with 4 items already at home subtracted before you shop. Free, no account.\nWhat's the one thing you always forget to put on the list?\nSend this to the friend who shops without a list.\nSource: Forq demo week (food-shopping-os.vercel.app), 29 Dec 2026. Photo: 1lenore (CC BY 2.0) via Openverse.\n#mealplan #pantrycooking #foodwaste",
       "chars": 488,
-      "built_at": "2026-12-31T06:14:35.200Z"
+      "built_at": "2026-12-31T15:57:16.668Z"
     },
     "metrics": null,
     "live_url": null,
@@ -7389,25 +7461,25 @@
         "detail": "skeleton: @dafinafitness · One item per slide · 35x outlier"
       },
       {
-        "at": "2026-12-31T06:10:42.454Z",
+        "at": "2026-12-31T15:52:51.321Z",
         "role": "Hooks",
         "action": "wrote 12 hooks, picked #5 (number)",
         "detail": "23 items, 4 you already own"
       },
       {
-        "at": "2026-12-31T06:11:47.996Z",
+        "at": "2026-12-31T15:54:00.358Z",
         "role": "Slides",
         "action": "rendered 3 of 3 slides",
         "detail": "reaction · text_card · end"
       },
       {
-        "at": "2026-12-31T06:12:59.200Z",
+        "at": "2026-12-31T15:55:20.751Z",
         "role": "Checker",
         "action": "passed 12 checks",
         "detail": "12 checks"
       },
       {
-        "at": "2026-12-31T06:14:35.200Z",
+        "at": "2026-12-31T15:57:16.668Z",
         "role": "Captions",
         "action": "caption written · 3 hashtags",
         "detail": "488 chars · \"For anyone who writes the shopping list from memory.\""

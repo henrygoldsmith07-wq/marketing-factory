@@ -62,6 +62,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #111; 
 .end-sub { position: absolute; left: 72px; right: 120px; top: 1120px; font-weight: 600; font-size: 40px; line-height: 1.3; color: #cfc8b8; }
 .end-brand { position: absolute; left: 72px; bottom: 150px; font-family: 'Anton'; font-size: 46px; color: #f7f3e8; }
 .end-url { position: absolute; left: 246px; bottom: 160px; font-weight: 500; font-size: 28px; color: #9a9384; }
+.end-cta { position: absolute; left: 72px; right: 110px; top: 1330px; font-weight: 600; font-size: 30px; line-height: 1.25; color: #cfc8b8; }
 .paper { background-color: #f4efe4; background-image: radial-gradient(rgba(23,21,15,.06) 1px, transparent 1.3px), radial-gradient(rgba(23,21,15,.035) 1px, transparent 1.3px); background-size: 13px 13px, 21px 21px; background-position: 0 0, 7px 11px; }
 .lc-kicker { position: absolute; left: 64px; top: 150px; font-weight: 700; font-size: 30px; letter-spacing: .16em; color: #f2b45f; }
 .lc-head { position: absolute; left: 60px; right: 70px; top: 214px; font-family: 'Anton'; line-height: .95; color: #f7f3e8; }
@@ -207,6 +208,7 @@ export function slideHtml(spec, ctx) {
   <div class="end-dot"></div>
   <div class="end-head" data-measure data-role="headline" data-fg="#f7f3e8" data-bg="#17150f">${esc(spec.headline)}</div>
   <div class="end-sub" data-measure data-role="sub" data-fg="#cfc8b8" data-bg="#17150f">${esc(spec.sub)}</div>
+  <div class="end-cta" data-measure data-role="foot" data-fg="#cfc8b8" data-bg="#17150f">Sources in the caption · full list linked in bio</div>
   <div class="end-brand" data-measure data-role="brand" data-fg="#f7f3e8" data-bg="#17150f">Forq</div>
   <div class="end-url" data-measure data-role="brand" data-fg="#9a9384" data-bg="#17150f">food-shopping-os.vercel.app</div>`;
   } else if (spec.type === "listicle_cover") {

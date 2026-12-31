@@ -22,3 +22,14 @@
 {"at":"2026-12-31T06:14:45.156Z","role":"Checker","action":"checked","detail":"8 events · 0 failing"}
 {"at":"2026-12-31T06:14:49.919Z","role":"Poster","action":"queue validated","detail":"8 waiting for Henry's yes · 0 posted"}
 {"at":"2026-12-31T06:14:58.378Z","role":"Learner","action":"research rules only","detail":"26 research rules · 0 measured rules · 0 posts with metrics"}
+{"at":"2026-12-31T15:52:43.412Z","role":"Scout","action":"read corpus","detail":"15 posts · 15 accounts · 14 profiles verified live · 4 formats · 3 hook patterns"}
+{"at":"2026-12-31T15:52:48.025Z","role":"Planner","action":"filled calendar","detail":"17 posts · {\"waiting\":8,\"making\":3,\"writing\":3,\"found\":3} · 8/20 slots filled (2026-12-29 + 6 days)"}
+{"at":"2026-12-31T15:52:51.323Z","role":"Hooks","action":"wrote hooks","detail":"14 posts touched · 11 picks"}
+{"at":"2026-12-31T15:55:05.771Z","role":"Slides","action":"rendered slides","detail":"forq-001 6/6 (cover, list_item, list_item, app, text_card, end) · forq-002 6/6 (cover, text_card, text_card, app, text_card, end) · forq-003 3/3 (reaction, text_card, end) · forq-004 5/5 (cover, before_after, app, text_card, end) · forq-005 1/1 (meme) · forq-006 5/5 (cover, before_after, app, text_card, end) · forq-007 4/6 (cover, list_item, list_item, app) · forq-008 3/5 (cover, text_card, text_card) · forq-009 2/4 (reaction, text_card) · forq-016 10/10 (listicle_cover, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app, listicle_app) · forq-017 3/3 (reaction, text_card, end)"}
+{"at":"2026-12-31T15:55:20.861Z","role":"Checker","action":"checked","detail":"8 events · 1 failing"}
+{"at":"2026-12-31T15:57:11.216Z","role":"Slides","action":"rendered slides","detail":"forq-006 5/5 (cover, before_after, app, text_card, end)"}
+{"at":"2026-12-31T15:57:12.396Z","role":"Checker","action":"checked + fixed","detail":"11 events · 0 failing"}
+{"at":"2026-12-31T15:57:16.674Z","role":"Captions","action":"wrote captions","detail":"8 captions"}
+{"at":"2026-12-31T15:57:25.729Z","role":"Checker","action":"checked","detail":"8 events · 0 failing"}
+{"at":"2026-12-31T15:57:32.174Z","role":"Poster","action":"queue validated","detail":"8 waiting for Henry's yes · 0 posted"}
+{"at":"2026-12-31T15:57:37.619Z","role":"Learner","action":"research rules only","detail":"26 research rules · 0 measured rules · 0 posts with metrics"}

@@ -145,6 +145,23 @@ for (const entry of [['light', light], ['dark', dark]]) {
   add('rules_base', 'Rule base keeps every research basis', rules.length >= 26 && missing.length === 0, missing.length ? 'missing basis: ' + missing.join(', ') : rules.length + ' rules');
 }
 
+// 11. end-card CTA names only what exists (fleet rule 31 Dec 2026)
+{
+  const APPROVED = 'Sources in the caption · full list linked in bio';
+  const bad = [];
+  for (const p of posts) {
+    for (const s of p.slides || []) {
+      const texts = ((s.metrics && s.metrics.texts) || []).map((t) => t.text || '');
+      if (s.type === 'end' && !texts.some((t) => t === APPROVED)) bad.push(p.id + ' end card missing the approved CTA');
+      for (const t of texts) {
+        if (/evidence file/i.test(t)) bad.push(p.id + ' names an evidence file');
+        if (/link in bio/i.test(t) && !/caption/i.test(t)) bad.push(p.id + ' link-in-bio without the caption');
+      }
+    }
+  }
+  add('end_cta', 'End cards name only what exists (approved CTA)', bad.length === 0, bad.length ? bad.slice(0, 4).join('; ') : 'approved CTA on every end card');
+}
+
 let failed = 0;
 for (const r of results) { console.log((r.ok ? 'PASS' : 'FAIL') + '  ' + r.name + (r.detail ? ' — ' + r.detail : '')); if (!r.ok) failed++; }
 console.log('\nAudit: ' + (results.length - failed) + '/' + results.length + ' pass');

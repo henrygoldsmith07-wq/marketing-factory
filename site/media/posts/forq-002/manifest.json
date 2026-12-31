@@ -1,6 +1,6 @@
 {
   "post_id": "forq-002",
-  "generated_at": "2026-12-31T06:11:13.095Z",
+  "generated_at": "2026-12-31T15:53:23.295Z",
   "slides": [
     {
       "n": 1,
@@ -376,6 +376,18 @@
             "w": 888,
             "h": 52,
             "fontSize": 40,
+            "fg": "#cfc8b8",
+            "bg": "#17150f",
+            "rightSafe": null
+          },
+          {
+            "role": "foot",
+            "text": "Sources in the caption · full list linked in bio",
+            "x": 72,
+            "y": 1330,
+            "w": 898,
+            "h": 38,
+            "fontSize": 30,
             "fg": "#cfc8b8",
             "bg": "#17150f",
             "rightSafe": null
