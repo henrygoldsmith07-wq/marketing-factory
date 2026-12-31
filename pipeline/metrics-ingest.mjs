@@ -69,7 +69,7 @@ export function toRows(input) {
   if (input && typeof input === "object" && input.posts) {
     const p = input.posts;
     if (Array.isArray(p)) return p;
-    return Object.entries(p).map(([k, v]) => ({ post_id: v.post_id || k, ...v }));
+    return Object.entries(p).map(([k, v]) => ({ ...v, post_id: v?.post_id || k }));
   }
   if (input && typeof input === "object") return [input];
   return [];
